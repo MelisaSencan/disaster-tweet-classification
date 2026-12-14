@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 510">
+<title>Illustrated floodplain with a bridge, rooftops and a relief boat</title>
+<defs>
+ <pattern id="lines" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 5L5 0" stroke="#2e3930" opacity=".15"/></pattern>
+ <filter id="grain"><feTurbulence baseFrequency=".66" numOctaves="3" seed="18" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope=".18"/></feComponentTransfer><feBlend in="SourceGraphic" mode="multiply"/></filter>
+ <clipPath id="terrain"><path d="M9 307 87 249 161 213 234 174 294 182 375 124 454 139 520 102 596 119 657 159 714 233 719 285 677 334 704 369 601 390 580 427 500 422 468 458 288 443 197 466 84 423 95 395 43 372Z"/></clipPath>
+</defs>
+<circle cx="478" cy="202" r="168" fill="#a63d2f"/>
+<circle cx="478" cy="202" r="148" fill="none" stroke="#efcbad" stroke-opacity=".55"/>
+<path d="M309 203h337M479 36v334" stroke="#e1b29b" opacity=".35" stroke-dasharray="3 8"/>
+<g fill="none" stroke="#857861" opacity=".42" stroke-width="1.1">
+<path d="M67 260Q-4 170 110 109T254 48Q326 63 283 113T196 181Q150 213 222 287"/><path d="M57 271Q-13 176 99 104T249 37Q340 49 293 115T206 181Q165 206 236 290"/>
+<path d="M46 282Q-23 178 87 101T244 27Q351 38 306 119T217 185Q178 208 247 297"/><path d="M34 294Q-34 179 75 99T240 18Q363 29 318 122T227 190Q191 212 260 304"/>
+<path d="M22 306Q-42 181 65 96T236 8Q376 16 330 127T237 193Q204 213 274 311"/>
+<path d="M578 378Q634 323 711 354M563 391Q632 330 716 366M557 407Q638 340 722 379M558 422Q641 350 726 391"/>
+</g>
+<g clip-path="url(#terrain)">
+<path d="M0 100H720V490H0z" fill="#c4b28e"/>
+<path d="M0 290 197 181 301 210 429 148 501 169 551 119 640 153 720 231 720 400H0Z" fill="#666c53"/>
+<path d="M0 322 155 218 212 219 272 251 362 208 425 236 510 183 586 158 720 238V435H0Z" fill="#3b5143"/>
+<path d="M0 331Q156 260 288 283T482 263Q564 233 720 236V450H0Z" fill="#798577"/>
+<path d="M0 369Q135 305 286 319T482 276Q581 241 720 267M0 391Q135 332 275 346T485 297Q589 270 720 288M0 422Q147 357 284 369T477 322Q597 293 720 309M0 455Q141 376 272 391T478 344Q591 312 720 336" fill="none" stroke="#d9d0ac" opacity=".62" stroke-width="2"/>
+<path d="M0 380 93 354 160 361 190 397 263 403 301 437 380 443 429 492H0Z" fill="#2e4437"/>
+<path d="M487 379 543 343 639 349 720 310V500H471Z" fill="#3f5848"/>
+<path d="M0 98H720V500H0Z" fill="url(#lines)"/>
+<g stroke="#423e2d" stroke-width="2">
+<path d="M538 237v42h52v-36l-25-22z" fill="#d8c3a0"/><path d="M528 241 562 208 601 242 580 242 564 226 547 243z" fill="#853f31"/>
+<path d="M599 217v40h43v-34l-22-17z" fill="#d6c8a9"/><path d="M590 224 619 196 650 225 636 225 619 211 606 224z" fill="#5e4733"/>
+<path d="M645 228v36h39v-30l-19-18z" fill="#d5b48e"/><path d="M638 234 665 207 692 236 681 236 665 222 650 235z" fill="#994c3a"/>
+<path d="M554 251h9v15h-9zm20-1h8v9h-8zm37-21h8v10h-8zm49 16h8v10h-8z" fill="#344439"/>
+</g>
+<g fill="none" stroke="#33382e"><path d="M102 275 327 259 481 277" stroke-width="7"/><path d="M108 285 327 270 474 286" stroke-width="3"/><path d="M153 277v37m127-43v37m116-31v30" stroke-width="5"/><path d="M162 292q50-40 112-6m16-9q45-26 99 8" stroke-width="4"/></g>
+<path d="M361 373q46 8 86-15l-15 24-52 10z" fill="#a63d2f" stroke="#422d22" stroke-width="3"/><path d="M394 370v-14l20-5 13 13m-19-13-3-13" fill="none" stroke="#413a29" stroke-width="4"/>
+<path d="M58 378 179 364 240 414 317 418 351 445 90 467Z" fill="#3a4e3c" filter="url(#grain)"/>
+</g>
+<path d="M24 316 125 244 202 221M505 419 565 397 661 382" fill="none" stroke="#d9ccb0" opacity=".8" stroke-width="2"/>
+<g stroke="#6c614f" fill="none" opacity=".7"><path d="M77 190h14m-7-7v14m540-126h14m-7-7v14m-78 389h14m-7-7v14"/>
+<path d="M103 449h72l31-25M592 80h65l22 32" stroke-dasharray="2 4"/></g>
+</svg>

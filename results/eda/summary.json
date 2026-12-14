@@ -1,0 +1,382 @@
+{
+  "total_rows": 76484,
+  "split_rows": {
+    "train": 53531,
+    "validation": 7793,
+    "test": 15160
+  },
+  "schema": {
+    "train": {
+      "tweet_text": {
+        "dtype": "string",
+        "_type": "Value"
+      },
+      "class_label": {
+        "dtype": "string",
+        "_type": "Value"
+      }
+    },
+    "validation": {
+      "tweet_text": {
+        "dtype": "string",
+        "_type": "Value"
+      },
+      "class_label": {
+        "dtype": "string",
+        "_type": "Value"
+      }
+    },
+    "test": {
+      "tweet_text": {
+        "dtype": "string",
+        "_type": "Value"
+      },
+      "class_label": {
+        "dtype": "string",
+        "_type": "Value"
+      }
+    }
+  },
+  "label_count": 10,
+  "labels": [
+    "caution_and_advice",
+    "displaced_people_and_evacuations",
+    "infrastructure_and_utility_damage",
+    "injured_or_dead_people",
+    "missing_or_found_people",
+    "not_humanitarian",
+    "other_relevant_information",
+    "requests_or_urgent_needs",
+    "rescue_volunteering_or_donation_effort",
+    "sympathy_and_support"
+  ],
+  "label_distribution": {
+    "rescue_volunteering_or_donation_effort": {
+      "count": 21278,
+      "percent_of_labeled_rows": 27.8202,
+      "split_counts": {
+        "train": 14891,
+        "validation": 2168,
+        "test": 4219
+      }
+    },
+    "other_relevant_information": {
+      "count": 12144,
+      "percent_of_labeled_rows": 15.8778,
+      "split_counts": {
+        "train": 8501,
+        "validation": 1236,
+        "test": 2407
+      }
+    },
+    "sympathy_and_support": {
+      "count": 8931,
+      "percent_of_labeled_rows": 11.677,
+      "split_counts": {
+        "train": 6250,
+        "validation": 909,
+        "test": 1772
+      }
+    },
+    "infrastructure_and_utility_damage": {
+      "count": 8163,
+      "percent_of_labeled_rows": 10.6728,
+      "split_counts": {
+        "train": 5715,
+        "validation": 831,
+        "test": 1617
+      }
+    },
+    "injured_or_dead_people": {
+      "count": 7303,
+      "percent_of_labeled_rows": 9.5484,
+      "split_counts": {
+        "train": 5110,
+        "validation": 746,
+        "test": 1447
+      }
+    },
+    "not_humanitarian": {
+      "count": 6296,
+      "percent_of_labeled_rows": 8.2318,
+      "split_counts": {
+        "train": 4407,
+        "validation": 644,
+        "test": 1245
+      }
+    },
+    "caution_and_advice": {
+      "count": 5394,
+      "percent_of_labeled_rows": 7.0525,
+      "split_counts": {
+        "train": 3774,
+        "validation": 550,
+        "test": 1070
+      }
+    },
+    "displaced_people_and_evacuations": {
+      "count": 3999,
+      "percent_of_labeled_rows": 5.2285,
+      "split_counts": {
+        "train": 2800,
+        "validation": 409,
+        "test": 790
+      }
+    },
+    "requests_or_urgent_needs": {
+      "count": 2618,
+      "percent_of_labeled_rows": 3.4229,
+      "split_counts": {
+        "train": 1833,
+        "validation": 264,
+        "test": 521
+      }
+    },
+    "missing_or_found_people": {
+      "count": 358,
+      "percent_of_labeled_rows": 0.4681,
+      "split_counts": {
+        "train": 250,
+        "validation": 36,
+        "test": 72
+      }
+    }
+  },
+  "imbalance": {
+    "largest_class": "rescue_volunteering_or_donation_effort",
+    "smallest_class": "missing_or_found_people",
+    "largest_to_smallest_ratio": 59.436
+  },
+  "missing": {
+    "overall": {
+      "tweet_text": {
+        "null": 0,
+        "empty": 0,
+        "whitespace_only": 0
+      },
+      "class_label": {
+        "null": 0,
+        "empty": 0,
+        "whitespace_only": 0
+      }
+    },
+    "train": {
+      "tweet_text": {
+        "null": 0,
+        "empty": 0,
+        "whitespace_only": 0
+      },
+      "class_label": {
+        "null": 0,
+        "empty": 0,
+        "whitespace_only": 0
+      }
+    },
+    "validation": {
+      "tweet_text": {
+        "null": 0,
+        "empty": 0,
+        "whitespace_only": 0
+      },
+      "class_label": {
+        "null": 0,
+        "empty": 0,
+        "whitespace_only": 0
+      }
+    },
+    "test": {
+      "tweet_text": {
+        "null": 0,
+        "empty": 0,
+        "whitespace_only": 0
+      },
+      "class_label": {
+        "null": 0,
+        "empty": 0,
+        "whitespace_only": 0
+      }
+    }
+  },
+  "duplicates": {
+    "exact": {
+      "repeated_text_groups": 6,
+      "rows_in_repeated_groups": 12,
+      "excess_rows": 6,
+      "conflicting_label_groups": 0,
+      "within_split_excess_rows": {
+        "train": 0,
+        "validation": 1,
+        "test": 1
+      },
+      "cross_split_text_groups": 4,
+      "cross_split_rows": 8,
+      "pairwise_split_overlap": [
+        {
+          "split_a": "train",
+          "split_b": "validation",
+          "shared_text_groups": 4,
+          "rows_in_a": 4,
+          "rows_in_b": 4
+        },
+        {
+          "split_a": "train",
+          "split_b": "test",
+          "shared_text_groups": 0,
+          "rows_in_a": 0,
+          "rows_in_b": 0
+        },
+        {
+          "split_a": "validation",
+          "split_b": "test",
+          "shared_text_groups": 0,
+          "rows_in_a": 0,
+          "rows_in_b": 0
+        }
+      ]
+    },
+    "normalized": {
+      "repeated_text_groups": 6,
+      "rows_in_repeated_groups": 12,
+      "excess_rows": 6,
+      "conflicting_label_groups": 0,
+      "within_split_excess_rows": {
+        "train": 0,
+        "validation": 1,
+        "test": 1
+      },
+      "cross_split_text_groups": 4,
+      "cross_split_rows": 8,
+      "pairwise_split_overlap": [
+        {
+          "split_a": "train",
+          "split_b": "validation",
+          "shared_text_groups": 4,
+          "rows_in_a": 4,
+          "rows_in_b": 4
+        },
+        {
+          "split_a": "train",
+          "split_b": "test",
+          "shared_text_groups": 0,
+          "rows_in_a": 0,
+          "rows_in_b": 0
+        },
+        {
+          "split_a": "validation",
+          "split_b": "test",
+          "shared_text_groups": 0,
+          "rows_in_a": 0,
+          "rows_in_b": 0
+        }
+      ]
+    }
+  },
+  "lengths": {
+    "overall": {
+      "characters": {
+        "count": 76484.0,
+        "mean": 141.6,
+        "std": 65.517,
+        "min": 11.0,
+        "50%": 125.0,
+        "90%": 252.0,
+        "95%": 273.0,
+        "99%": 284.0,
+        "max": 959.0
+      },
+      "whitespace_tokens": {
+        "count": 76484.0,
+        "mean": 22.105,
+        "std": 10.708,
+        "min": 3.0,
+        "50%": 19.0,
+        "90%": 39.0,
+        "95%": 44.0,
+        "99%": 50.0,
+        "max": 99.0
+      }
+    },
+    "train": {
+      "characters": {
+        "count": 53531.0,
+        "mean": 141.617,
+        "std": 65.711,
+        "min": 13.0,
+        "50%": 125.0,
+        "90%": 252.0,
+        "95%": 273.0,
+        "99%": 284.0,
+        "max": 945.0
+      },
+      "whitespace_tokens": {
+        "count": 53531.0,
+        "mean": 22.112,
+        "std": 10.709,
+        "min": 3.0,
+        "50%": 19.0,
+        "90%": 39.0,
+        "95%": 44.0,
+        "99%": 50.0,
+        "max": 96.0
+      }
+    },
+    "validation": {
+      "characters": {
+        "count": 7793.0,
+        "mean": 141.082,
+        "std": 64.639,
+        "min": 20.0,
+        "50%": 124.0,
+        "90%": 251.0,
+        "95%": 273.0,
+        "99%": 285.0,
+        "max": 475.0
+      },
+      "whitespace_tokens": {
+        "count": 7793.0,
+        "mean": 22.013,
+        "std": 10.693,
+        "min": 3.0,
+        "50%": 19.0,
+        "90%": 39.0,
+        "95%": 44.0,
+        "99%": 49.0,
+        "max": 64.0
+      }
+    },
+    "test": {
+      "characters": {
+        "count": 15160.0,
+        "mean": 141.805,
+        "std": 65.28,
+        "min": 11.0,
+        "50%": 125.0,
+        "90%": 252.0,
+        "95%": 273.0,
+        "99%": 283.0,
+        "max": 959.0
+      },
+      "whitespace_tokens": {
+        "count": 15160.0,
+        "mean": 22.124,
+        "std": 10.716,
+        "min": 3.0,
+        "50%": 19.0,
+        "90%": 39.0,
+        "95%": 44.0,
+        "99%": 50.0,
+        "max": 99.0
+      }
+    }
+  },
+  "dataset": {
+    "id": "QCRI/HumAID-all",
+    "revision": "559c1937679b0a1d249f87b2a5b26ea665929509",
+    "files": {
+      "train": "data/train-00000-of-00001.parquet",
+      "validation": "data/validation-00000-of-00001.parquet",
+      "test": "data/test-00000-of-00001.parquet"
+    }
+  },
+  "sampling_seed": 42
+}

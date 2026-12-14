@@ -1,0 +1,5785 @@
+{
+  "kind": "experiments",
+  "primary_metric": "macro_f1",
+  "std_ddof": 1,
+  "plan_digest": "094f04899a37739ef08df5118833ec0f6a4db9a0b8943ce5d8d15d7930d1dc66",
+  "completed_folds": {
+    "textcnn": 5,
+    "bilstm": 5,
+    "bert_full": 5,
+    "bert_lora": 5
+  },
+  "summary": {
+    "textcnn": {
+      "accuracy": {
+        "mean": 0.6833192263732996,
+        "std": 0.01927057355797308,
+        "observed": 5
+      },
+      "macro_precision": {
+        "mean": 0.6661510229406565,
+        "std": 0.010627164926992552,
+        "observed": 5
+      },
+      "macro_recall": {
+        "mean": 0.6859433048714833,
+        "std": 0.0058387100840234804,
+        "observed": 5
+      },
+      "macro_f1": {
+        "mean": 0.6685918519558761,
+        "std": 0.007165754033180528,
+        "observed": 5
+      },
+      "weighted_f1": {
+        "mean": 0.688471631576844,
+        "std": 0.016510515895414923,
+        "observed": 5
+      },
+      "training_and_validation_seconds": {
+        "mean": 67.19028304939991,
+        "std": 31.897529453866284,
+        "observed": 5
+      },
+      "cuda_peak_allocated_bytes": {
+        "mean": 87067443.2,
+        "std": 220526.90543151417,
+        "observed": 5
+      },
+      "per_class": {
+        "caution_and_advice": {
+          "precision": {
+            "mean": 0.618177419510208,
+            "std": 0.024090048694468985,
+            "observed": 5
+          },
+          "recall": {
+            "mean": 0.5953916419273807,
+            "std": 0.03401582599233575,
+            "observed": 5
+          },
+          "f1": {
+            "mean": 0.6054705550183037,
+            "std": 0.008365899792760497,
+            "observed": 5
+          },
+          "support": {
+            "mean": 754.8,
+            "std": 0.4472135954999579,
+            "observed": 5
+          }
+        },
+        "displaced_people_and_evacuations": {
+          "precision": {
+            "mean": 0.8164285019248798,
+            "std": 0.04536533331352769,
+            "observed": 5
+          },
+          "recall": {
+            "mean": 0.8617857142857143,
+            "std": 0.017523672036210122,
+            "observed": 5
+          },
+          "f1": {
+            "mean": 0.8375804048344432,
+            "std": 0.016509794796250195,
+            "observed": 5
+          },
+          "support": {
+            "mean": 560,
+            "std": 0.0,
+            "observed": 5
+          }
+        },
+        "infrastructure_and_utility_damage": {
+          "precision": {
+            "mean": 0.7662927251695458,
+            "std": 0.04365262219220951,
+            "observed": 5
+          },
+          "recall": {
+            "mean": 0.7483814523184602,
+            "std": 0.059016545518334386,
+            "observed": 5
+          },
+          "f1": {
+            "mean": 0.7544760742858024,
+            "std": 0.012276163342298712,
+            "observed": 5
+          },
+          "support": {
+            "mean": 1143,
+            "std": 0.0,
+            "observed": 5
+          }
+        },
+        "injured_or_dead_people": {
+          "precision": {
+            "mean": 0.8693912295859344,
+            "std": 0.02621832566413174,
+            "observed": 5
+          },
+          "recall": {
+            "mean": 0.8992172211350293,
+            "std": 0.018068674474187273,
+            "observed": 5
+          },
+          "f1": {
+            "mean": 0.8836641011766357,
+            "std": 0.009252489813880774,
+            "observed": 5
+          },
+          "support": {
+            "mean": 1022,
+            "std": 0.0,
+            "observed": 5
+          }
+        },
+        "missing_or_found_people": {
+          "precision": {
+            "mean": 0.5925368011202569,
+            "std": 0.09506814989230987,
+            "observed": 5
+          },
+          "recall": {
+            "mean": 0.708,
+            "std": 0.09549869109050657,
+            "observed": 5
+          },
+          "f1": {
+            "mean": 0.6369776628600158,
+            "std": 0.05286286668612773,
+            "observed": 5
+          },
+          "support": {
+            "mean": 50,
+            "std": 0.0,
+            "observed": 5
+          }
+        },
+        "not_humanitarian": {
+          "precision": {
+            "mean": 0.4572800314623364,
+            "std": 0.013949791902091913,
+            "observed": 5
+          },
+          "recall": {
+            "mean": 0.4928740016627158,
+            "std": 0.045872976695472835,
+            "observed": 5
+          },
+          "f1": {
+            "mean": 0.47314388782954697,
+            "std": 0.01844730252526148,
+            "observed": 5
+          },
+          "support": {
+            "mean": 881.4,
+            "std": 0.5477225575051661,
+            "observed": 5
+          }
+        },
+        "other_relevant_information": {
+          "precision": {
+            "mean": 0.4474441809197306,
+            "std": 0.03262815213009244,
+            "observed": 5
+          },
+          "recall": {
+            "mean": 0.4928757478299962,
+            "std": 0.050518180334573136,
+            "observed": 5
+          },
+          "f1": {
+            "mean": 0.4663465023686851,
+            "std": 0.013281891144705116,
+            "observed": 5
+          },
+          "support": {
+            "mean": 1700.2,
+            "std": 0.4472135954999579,
+            "observed": 5
+          }
+        },
+        "requests_or_urgent_needs": {
+          "precision": {
+            "mean": 0.43160982959575417,
+            "std": 0.09479972371038455,
+            "observed": 5
+          },
+          "recall": {
+            "mean": 0.6061360015485178,
+            "std": 0.12216574284375818,
+            "observed": 5
+          },
+          "f1": {
+            "mean": 0.48712459620885107,
+            "std": 0.0347922620310753,
+            "observed": 5
+          },
+          "support": {
+            "mean": 366.6,
+            "std": 0.5477225575051661,
+            "observed": 5
+          }
+        },
+        "rescue_volunteering_or_donation_effort": {
+          "precision": {
+            "mean": 0.8325521272754275,
+            "std": 0.052852144564463986,
+            "observed": 5
+          },
+          "recall": {
+            "mean": 0.7296171927468099,
+            "std": 0.10503042109710782,
+            "observed": 5
+          },
+          "f1": {
+            "mean": 0.7711548387186226,
+            "std": 0.047072295965628765,
+            "observed": 5
+          },
+          "support": {
+            "mean": 2978,
+            "std": 0.0,
+            "observed": 5
+          }
+        },
+        "sympathy_and_support": {
+          "precision": {
+            "mean": 0.8297973828424924,
+            "std": 0.0692176834509214,
+            "observed": 5
+          },
+          "recall": {
+            "mean": 0.7251540752602081,
+            "std": 0.0586376436534365,
+            "observed": 5
+          },
+          "f1": {
+            "mean": 0.7699798962578541,
+            "std": 0.01560813580459325,
+            "observed": 5
+          },
+          "support": {
+            "mean": 1249.4,
+            "std": 0.5477225575051661,
+            "observed": 5
+          }
+        }
+      }
+    },
+    "bilstm": {
+      "accuracy": {
+        "mean": 0.708147473124195,
+        "std": 0.007898829505207471,
+        "observed": 5
+      },
+      "macro_precision": {
+        "mean": 0.6832751372296972,
+        "std": 0.0052894907396019005,
+        "observed": 5
+      },
+      "macro_recall": {
+        "mean": 0.7104129788447631,
+        "std": 0.0179739107645073,
+        "observed": 5
+      },
+      "macro_f1": {
+        "mean": 0.693083431715805,
+        "std": 0.00706052667321507,
+        "observed": 5
+      },
+      "weighted_f1": {
+        "mean": 0.7093417572577982,
+        "std": 0.006232276454004686,
+        "observed": 5
+      },
+      "training_and_validation_seconds": {
+        "mean": 116.23686114040001,
+        "std": 20.212782339949936,
+        "observed": 5
+      },
+      "cuda_peak_allocated_bytes": {
+        "mean": 98776268.8,
+        "std": 456703.36860942905,
+        "observed": 5
+      },
+      "per_class": {
+        "caution_and_advice": {
+          "precision": {
+            "mean": 0.6197634534603876,
+            "std": 0.010017583871061272,
+            "observed": 5
+          },
+          "recall": {
+            "mean": 0.615267272120435,
+            "std": 0.028735655795420655,
+            "observed": 5
+          },
+          "f1": {
+            "mean": 0.6170698461480041,
+            "std": 0.011489606221978692,
+            "observed": 5
+          },
+          "support": {
+            "mean": 754.8,
+            "std": 0.4472135954999579,
+            "observed": 5
+          }
+        },
+        "displaced_people_and_evacuations": {
+          "precision": {
+            "mean": 0.834125172430777,
+            "std": 0.02595484484421645,
+            "observed": 5
+          },
+          "recall": {
+            "mean": 0.8653571428571428,
+            "std": 0.026744015161130456,
+            "observed": 5
+          },
+          "f1": {
+            "mean": 0.8489987292697384,
+            "std": 0.015026311886963366,
+            "observed": 5
+          },
+          "support": {
+            "mean": 560,
+            "std": 0.0,
+            "observed": 5
+          }
+        },
+        "infrastructure_and_utility_damage": {
+          "precision": {
+            "mean": 0.7522627011401419,
+            "std": 0.020433664707857468,
+            "observed": 5
+          },
+          "recall": {
+            "mean": 0.8001749781277341,
+            "std": 0.016151154168628966,
+            "observed": 5
+          },
+          "f1": {
+            "mean": 0.7752787595050926,
+            "std": 0.012417928439422821,
+            "observed": 5
+          },
+          "support": {
+            "mean": 1143,
+            "std": 0.0,
+            "observed": 5
+          }
+        },
+        "injured_or_dead_people": {
+          "precision": {
+            "mean": 0.8921502678432326,
+            "std": 0.010031018353881642,
+            "observed": 5
+          },
+          "recall": {
+            "mean": 0.9086105675146771,
+            "std": 0.013462459543143016,
+            "observed": 5
+          },
+          "f1": {
+            "mean": 0.9002254925920672,
+            "std": 0.007128236615952027,
+            "observed": 5
+          },
+          "support": {
+            "mean": 1022,
+            "std": 0.0,
+            "observed": 5
+          }
+        },
+        "missing_or_found_people": {
+          "precision": {
+            "mean": 0.6948506571087216,
+            "std": 0.036468846650540454,
+            "observed": 5
+          },
+          "recall": {
+            "mean": 0.74,
+            "std": 0.06782329983125267,
+            "observed": 5
+          },
+          "f1": {
+            "mean": 0.7148758207736535,
+            "std": 0.035349656030364794,
+            "observed": 5
+          },
+          "support": {
+            "mean": 50,
+            "std": 0.0,
+            "observed": 5
+          }
+        },
+        "not_humanitarian": {
+          "precision": {
+            "mean": 0.4765663941777922,
+            "std": 0.018642001912074744,
+            "observed": 5
+          },
+          "recall": {
+            "mean": 0.5495705508839934,
+            "std": 0.037523931355424964,
+            "observed": 5
+          },
+          "f1": {
+            "mean": 0.5096411403373324,
+            "std": 0.015145543540738302,
+            "observed": 5
+          },
+          "support": {
+            "mean": 881.4,
+            "std": 0.5477225575051661,
+            "observed": 5
+          }
+        },
+        "other_relevant_information": {
+          "precision": {
+            "mean": 0.4995850870335531,
+            "std": 0.014857973115088673,
+            "observed": 5
+          },
+          "recall": {
+            "mean": 0.4441879863056334,
+            "std": 0.0385509490027007,
+            "observed": 5
+          },
+          "f1": {
+            "mean": 0.469173054279602,
+            "std": 0.017211098416511764,
+            "observed": 5
+          },
+          "support": {
+            "mean": 1700.2,
+            "std": 0.4472135954999579,
+            "observed": 5
+          }
+        },
+        "requests_or_urgent_needs": {
+          "precision": {
+            "mean": 0.4373894856359569,
+            "std": 0.05808620230548057,
+            "observed": 5
+          },
+          "recall": {
+            "mean": 0.6263486249460253,
+            "std": 0.08587990756774586,
+            "observed": 5
+          },
+          "f1": {
+            "mean": 0.5077194309224228,
+            "std": 0.016615324347097588,
+            "observed": 5
+          },
+          "support": {
+            "mean": 366.6,
+            "std": 0.5477225575051661,
+            "observed": 5
+          }
+        },
+        "rescue_volunteering_or_donation_effort": {
+          "precision": {
+            "mean": 0.8406878971930208,
+            "std": 0.011006062389185969,
+            "observed": 5
+          },
+          "recall": {
+            "mean": 0.7753525856279382,
+            "std": 0.03315803227220166,
+            "observed": 5
+          },
+          "f1": {
+            "mean": 0.8063087788639588,
+            "std": 0.016820142013415782,
+            "observed": 5
+          },
+          "support": {
+            "mean": 2978,
+            "std": 0.0,
+            "observed": 5
+          }
+        },
+        "sympathy_and_support": {
+          "precision": {
+            "mean": 0.7853702562733883,
+            "std": 0.040183548479333545,
+            "observed": 5
+          },
+          "recall": {
+            "mean": 0.7792600800640512,
+            "std": 0.02319501027298289,
+            "observed": 5
+          },
+          "f1": {
+            "mean": 0.7815432644661782,
+            "std": 0.01724643990755341,
+            "observed": 5
+          },
+          "support": {
+            "mean": 1249.4,
+            "std": 0.5477225575051661,
+            "observed": 5
+          }
+        }
+      }
+    },
+    "bert_full": {
+      "accuracy": {
+        "mean": 0.7665103479494795,
+        "std": 0.0029951101100228355,
+        "observed": 5
+      },
+      "macro_precision": {
+        "mean": 0.7403839649356484,
+        "std": 0.008011268046302115,
+        "observed": 5
+      },
+      "macro_recall": {
+        "mean": 0.7661617500640617,
+        "std": 0.011997347234548105,
+        "observed": 5
+      },
+      "macro_f1": {
+        "mean": 0.7503324109730449,
+        "std": 0.006080512579165148,
+        "observed": 5
+      },
+      "weighted_f1": {
+        "mean": 0.7645680909562876,
+        "std": 0.002291190708504637,
+        "observed": 5
+      },
+      "training_and_validation_seconds": {
+        "mean": 2442.9133372036003,
+        "std": 1126.4272638233556,
+        "observed": 5
+      },
+      "cuda_peak_allocated_bytes": {
+        "mean": 2415503360,
+        "std": 0.0,
+        "observed": 5
+      },
+      "per_class": {
+        "caution_and_advice": {
+          "precision": {
+            "mean": 0.6911140856348451,
+            "std": 0.0185901151211439,
+            "observed": 5
+          },
+          "recall": {
+            "mean": 0.7281335745779683,
+            "std": 0.014620604205695284,
+            "observed": 5
+          },
+          "f1": {
+            "mean": 0.7089386672225563,
+            "std": 0.010488954389348826,
+            "observed": 5
+          },
+          "support": {
+            "mean": 754.8,
+            "std": 0.4472135954999579,
+            "observed": 5
+          }
+        },
+        "displaced_people_and_evacuations": {
+          "precision": {
+            "mean": 0.8537226642159624,
+            "std": 0.03390356908924583,
+            "observed": 5
+          },
+          "recall": {
+            "mean": 0.9146428571428572,
+            "std": 0.01643439337834791,
+            "observed": 5
+          },
+          "f1": {
+            "mean": 0.8825987478606035,
+            "std": 0.01311863105546816,
+            "observed": 5
+          },
+          "support": {
+            "mean": 560,
+            "std": 0.0,
+            "observed": 5
+          }
+        },
+        "infrastructure_and_utility_damage": {
+          "precision": {
+            "mean": 0.7884196124626227,
+            "std": 0.018874452883447856,
+            "observed": 5
+          },
+          "recall": {
+            "mean": 0.8414698162729659,
+            "std": 0.020735092711745524,
+            "observed": 5
+          },
+          "f1": {
+            "mean": 0.8137168377926987,
+            "std": 0.004367962002590492,
+            "observed": 5
+          },
+          "support": {
+            "mean": 1143,
+            "std": 0.0,
+            "observed": 5
+          }
+        },
+        "injured_or_dead_people": {
+          "precision": {
+            "mean": 0.9075503418756206,
+            "std": 0.012341824224843135,
+            "observed": 5
+          },
+          "recall": {
+            "mean": 0.9504892367906067,
+            "std": 0.007471079909519014,
+            "observed": 5
+          },
+          "f1": {
+            "mean": 0.9284395946517658,
+            "std": 0.0031235668952305446,
+            "observed": 5
+          },
+          "support": {
+            "mean": 1022,
+            "std": 0.0,
+            "observed": 5
+          }
+        },
+        "missing_or_found_people": {
+          "precision": {
+            "mean": 0.7569652460962131,
+            "std": 0.04880450875579594,
+            "observed": 5
+          },
+          "recall": {
+            "mean": 0.784,
+            "std": 0.07127411872482182,
+            "observed": 5
+          },
+          "f1": {
+            "mean": 0.7679333222586593,
+            "std": 0.0406475123072901,
+            "observed": 5
+          },
+          "support": {
+            "mean": 50,
+            "std": 0.0,
+            "observed": 5
+          }
+        },
+        "not_humanitarian": {
+          "precision": {
+            "mean": 0.620491256177798,
+            "std": 0.028248896109098646,
+            "observed": 5
+          },
+          "recall": {
+            "mean": 0.5822393126755053,
+            "std": 0.06266959101311012,
+            "observed": 5
+          },
+          "f1": {
+            "mean": 0.5980142543973612,
+            "std": 0.022463102666577098,
+            "observed": 5
+          },
+          "support": {
+            "mean": 881.4,
+            "std": 0.5477225575051661,
+            "observed": 5
+          }
+        },
+        "other_relevant_information": {
+          "precision": {
+            "mean": 0.5811872496748725,
+            "std": 0.021753714409897307,
+            "observed": 5
+          },
+          "recall": {
+            "mean": 0.5081732544869799,
+            "std": 0.0417330226079682,
+            "observed": 5
+          },
+          "f1": {
+            "mean": 0.5407876389798268,
+            "std": 0.01740681051856911,
+            "observed": 5
+          },
+          "support": {
+            "mean": 1700.2,
+            "std": 0.4472135954999579,
+            "observed": 5
+          }
+        },
+        "requests_or_urgent_needs": {
+          "precision": {
+            "mean": 0.5034549489780177,
+            "std": 0.03262974658781602,
+            "observed": 5
+          },
+          "recall": {
+            "mean": 0.6797620642932655,
+            "std": 0.046923074422953674,
+            "observed": 5
+          },
+          "f1": {
+            "mean": 0.5765978849253824,
+            "std": 0.011579641906576883,
+            "observed": 5
+          },
+          "support": {
+            "mean": 366.6,
+            "std": 0.5477225575051661,
+            "observed": 5
+          }
+        },
+        "rescue_volunteering_or_donation_effort": {
+          "precision": {
+            "mean": 0.8639536576881877,
+            "std": 0.015829925600273794,
+            "observed": 5
+          },
+          "recall": {
+            "mean": 0.8419073203492277,
+            "std": 0.024556067839205928,
+            "observed": 5
+          },
+          "f1": {
+            "mean": 0.8524350949022126,
+            "std": 0.00754019198231469,
+            "observed": 5
+          },
+          "support": {
+            "mean": 2978,
+            "std": 0.0,
+            "observed": 5
+          }
+        },
+        "sympathy_and_support": {
+          "precision": {
+            "mean": 0.8369805865523443,
+            "std": 0.010552383824909861,
+            "observed": 5
+          },
+          "recall": {
+            "mean": 0.830800064051241,
+            "std": 0.012179631353326562,
+            "observed": 5
+          },
+          "f1": {
+            "mean": 0.8338620667393821,
+            "std": 0.010613169246784836,
+            "observed": 5
+          },
+          "support": {
+            "mean": 1249.4,
+            "std": 0.5477225575051661,
+            "observed": 5
+          }
+        }
+      }
+    },
+    "bert_lora": {
+      "accuracy": {
+        "mean": 0.753526126030068,
+        "std": 0.005248178733141922,
+        "observed": 5
+      },
+      "macro_precision": {
+        "mean": 0.7157759319434208,
+        "std": 0.006834431277343594,
+        "observed": 5
+      },
+      "macro_recall": {
+        "mean": 0.769479750110612,
+        "std": 0.016887242251731552,
+        "observed": 5
+      },
+      "macro_f1": {
+        "mean": 0.7351525366173438,
+        "std": 0.007941439669245544,
+        "observed": 5
+      },
+      "weighted_f1": {
+        "mean": 0.7481784650514149,
+        "std": 0.004493469564460224,
+        "observed": 5
+      },
+      "training_and_validation_seconds": {
+        "mean": 1102.1747832814,
+        "std": 109.38793428627,
+        "observed": 5
+      },
+      "cuda_peak_allocated_bytes": {
+        "mean": 1316446208,
+        "std": 0.0,
+        "observed": 5
+      },
+      "per_class": {
+        "caution_and_advice": {
+          "precision": {
+            "mean": 0.6209650069626673,
+            "std": 0.011157804388501709,
+            "observed": 5
+          },
+          "recall": {
+            "mean": 0.7755676568236514,
+            "std": 0.023412657291435254,
+            "observed": 5
+          },
+          "f1": {
+            "mean": 0.6895315961327977,
+            "std": 0.011443450128532331,
+            "observed": 5
+          },
+          "support": {
+            "mean": 754.8,
+            "std": 0.4472135954999579,
+            "observed": 5
+          }
+        },
+        "displaced_people_and_evacuations": {
+          "precision": {
+            "mean": 0.8234244149310439,
+            "std": 0.01978111549222714,
+            "observed": 5
+          },
+          "recall": {
+            "mean": 0.9378571428571428,
+            "std": 0.011736911946539275,
+            "observed": 5
+          },
+          "f1": {
+            "mean": 0.8767433442637353,
+            "std": 0.010009196250436881,
+            "observed": 5
+          },
+          "support": {
+            "mean": 560,
+            "std": 0.0,
+            "observed": 5
+          }
+        },
+        "infrastructure_and_utility_damage": {
+          "precision": {
+            "mean": 0.7716511764498483,
+            "std": 0.016916892825767933,
+            "observed": 5
+          },
+          "recall": {
+            "mean": 0.8507436570428696,
+            "std": 0.01690373846052649,
+            "observed": 5
+          },
+          "f1": {
+            "mean": 0.8090150291120746,
+            "std": 0.005808481738202451,
+            "observed": 5
+          },
+          "support": {
+            "mean": 1143,
+            "std": 0.0,
+            "observed": 5
+          }
+        },
+        "injured_or_dead_people": {
+          "precision": {
+            "mean": 0.9033425843694012,
+            "std": 0.005715166331501244,
+            "observed": 5
+          },
+          "recall": {
+            "mean": 0.950880626223092,
+            "std": 0.006541884403305941,
+            "observed": 5
+          },
+          "f1": {
+            "mean": 0.926493272661532,
+            "std": 0.005202900160264043,
+            "observed": 5
+          },
+          "support": {
+            "mean": 1022,
+            "std": 0.0,
+            "observed": 5
+          }
+        },
+        "missing_or_found_people": {
+          "precision": {
+            "mean": 0.7002008959542863,
+            "std": 0.06086966938369869,
+            "observed": 5
+          },
+          "recall": {
+            "mean": 0.808,
+            "std": 0.09121403400793103,
+            "observed": 5
+          },
+          "f1": {
+            "mean": 0.7447844867199706,
+            "std": 0.028629731983879633,
+            "observed": 5
+          },
+          "support": {
+            "mean": 50,
+            "std": 0.0,
+            "observed": 5
+          }
+        },
+        "not_humanitarian": {
+          "precision": {
+            "mean": 0.5791763282743015,
+            "std": 0.007918947277351875,
+            "observed": 5
+          },
+          "recall": {
+            "mean": 0.6067396614340023,
+            "std": 0.06037791678201454,
+            "observed": 5
+          },
+          "f1": {
+            "mean": 0.5912631047289203,
+            "std": 0.02758963375523123,
+            "observed": 5
+          },
+          "support": {
+            "mean": 881.4,
+            "std": 0.5477225575051661,
+            "observed": 5
+          }
+        },
+        "other_relevant_information": {
+          "precision": {
+            "mean": 0.5909496531707242,
+            "std": 0.028061301888945404,
+            "observed": 5
+          },
+          "recall": {
+            "mean": 0.3972476397966594,
+            "std": 0.027052446944899753,
+            "observed": 5
+          },
+          "f1": {
+            "mean": 0.47390430606130135,
+            "std": 0.011102980908644238,
+            "observed": 5
+          },
+          "support": {
+            "mean": 1700.2,
+            "std": 0.4472135954999579,
+            "observed": 5
+          }
+        },
+        "requests_or_urgent_needs": {
+          "precision": {
+            "mean": 0.4699626232142219,
+            "std": 0.04142195033646962,
+            "observed": 5
+          },
+          "recall": {
+            "mean": 0.7152409880734355,
+            "std": 0.03420010163958009,
+            "observed": 5
+          },
+          "f1": {
+            "mean": 0.5653768933674611,
+            "std": 0.021885008867611265,
+            "observed": 5
+          },
+          "support": {
+            "mean": 366.6,
+            "std": 0.5477225575051661,
+            "observed": 5
+          }
+        },
+        "rescue_volunteering_or_donation_effort": {
+          "precision": {
+            "mean": 0.8639737641833527,
+            "std": 0.009911410710118963,
+            "observed": 5
+          },
+          "recall": {
+            "mean": 0.8298858294157152,
+            "std": 0.01784558213889215,
+            "observed": 5
+          },
+          "f1": {
+            "mean": 0.8464292010793374,
+            "std": 0.006790985943167545,
+            "observed": 5
+          },
+          "support": {
+            "mean": 2978,
+            "std": 0.0,
+            "observed": 5
+          }
+        },
+        "sympathy_and_support": {
+          "precision": {
+            "mean": 0.8341128719243601,
+            "std": 0.02104852008419834,
+            "observed": 5
+          },
+          "recall": {
+            "mean": 0.8226342994395517,
+            "std": 0.02186303132699212,
+            "observed": 5
+          },
+          "f1": {
+            "mean": 0.8279841320463085,
+            "std": 0.010056011448978495,
+            "observed": 5
+          },
+          "support": {
+            "mean": 1249.4,
+            "std": 0.5477225575051661,
+            "observed": 5
+          }
+        }
+      }
+    }
+  },
+  "fold_records": {
+    "textcnn": [
+      {
+        "context": {
+          "model": "textcnn",
+          "fold": 1,
+          "kind": "experiments",
+          "plan_digest": "094f04899a37739ef08df5118833ec0f6a4db9a0b8943ce5d8d15d7930d1dc66",
+          "dataset_revision": "559c1937679b0a1d249f87b2a5b26ea665929509",
+          "settings": {
+            "epochs": 12,
+            "learning_rate": 0.001,
+            "patience": 2,
+            "gradient_accumulation_steps": 1,
+            "mixed_precision": false,
+            "class_weighting": true,
+            "warmup_ratio": 0.0,
+            "seed": 43,
+            "max_grad_norm": null
+          },
+          "model_config": {
+            "batch_size": 64,
+            "learning_rate": 0.001,
+            "epochs": 12,
+            "embedding_dim": 128,
+            "filters_per_kernel": 128,
+            "kernel_sizes": [
+              3,
+              4,
+              5
+            ],
+            "dropout": 0.3,
+            "class_weighting": true,
+            "smoke_test": {
+              "train_samples": 512,
+              "validation_samples": 256,
+              "epochs": 2
+            },
+            "max_length": 128
+          },
+          "device": "cuda",
+          "batch_size": 64,
+          "max_length": 128,
+          "keep_best_checkpoint": false
+        },
+        "status": "completed",
+        "epochs_completed": 4,
+        "best_epoch": 2,
+        "internal_validation_macro_f1": 0.6522475322279957,
+        "metrics": {
+          "accuracy": 0.6555202690080328,
+          "macro_precision": 0.6477096070626284,
+          "macro_recall": 0.6917116506517692,
+          "macro_f1": 0.6589835866910057,
+          "weighted_f1": 0.6632711368165052
+        },
+        "per_class": {
+          "caution_and_advice": {
+            "precision": 0.6042496679946879,
+            "recall": 0.603448275862069,
+            "f1": 0.6038487060384871,
+            "support": 754,
+            "roc_auc": 0.938873236095593
+          },
+          "displaced_people_and_evacuations": {
+            "precision": 0.8301886792452831,
+            "recall": 0.8642857142857143,
+            "f1": 0.8468941382327209,
+            "support": 560,
+            "roc_auc": 0.986005920700628
+          },
+          "infrastructure_and_utility_damage": {
+            "precision": 0.7150706436420722,
+            "recall": 0.7970253718285214,
+            "f1": 0.7538270583367811,
+            "support": 1143,
+            "roc_auc": 0.9603628705671438
+          },
+          "injured_or_dead_people": {
+            "precision": 0.8402527075812274,
+            "recall": 0.910958904109589,
+            "f1": 0.8741784037558685,
+            "support": 1022,
+            "roc_auc": 0.9885701271732743
+          },
+          "missing_or_found_people": {
+            "precision": 0.5652173913043478,
+            "recall": 0.78,
+            "f1": 0.6554621848739496,
+            "support": 50,
+            "roc_auc": 0.9970833333333333
+          },
+          "not_humanitarian": {
+            "precision": 0.47256857855361595,
+            "recall": 0.42970521541950113,
+            "f1": 0.4501187648456057,
+            "support": 882,
+            "roc_auc": 0.887520012076492
+          },
+          "other_relevant_information": {
+            "precision": 0.39465999165623694,
+            "recall": 0.5561434450323339,
+            "f1": 0.46168862859931675,
+            "support": 1701,
+            "roc_auc": 0.8245995023340942
+          },
+          "requests_or_urgent_needs": {
+            "precision": 0.395,
+            "recall": 0.6475409836065574,
+            "f1": 0.4906832298136646,
+            "support": 366,
+            "roc_auc": 0.9349383264102482
+          },
+          "rescue_volunteering_or_donation_effort": {
+            "precision": 0.9116531165311653,
+            "recall": 0.564808596373405,
+            "f1": 0.6974911880572258,
+            "support": 2978,
+            "roc_auc": 0.9428935902623378
+          },
+          "sympathy_and_support": {
+            "precision": 0.7482352941176471,
+            "recall": 0.7632,
+            "f1": 0.7556435643564356,
+            "support": 1250,
+            "roc_auc": 0.9512981387478849
+          }
+        },
+        "label_to_id": {
+          "caution_and_advice": 0,
+          "displaced_people_and_evacuations": 1,
+          "infrastructure_and_utility_damage": 2,
+          "injured_or_dead_people": 3,
+          "missing_or_found_people": 4,
+          "not_humanitarian": 5,
+          "other_relevant_information": 6,
+          "requests_or_urgent_needs": 7,
+          "rescue_volunteering_or_donation_effort": 8,
+          "sympathy_and_support": 9
+        },
+        "training_label_counts": {
+          "injured_or_dead_people": 3475,
+          "infrastructure_and_utility_damage": 3886,
+          "rescue_volunteering_or_donation_effort": 10125,
+          "sympathy_and_support": 4247,
+          "requests_or_urgent_needs": 1247,
+          "other_relevant_information": 5780,
+          "caution_and_advice": 2567,
+          "not_humanitarian": 2996,
+          "displaced_people_and_evacuations": 1904,
+          "missing_or_found_people": 170
+        },
+        "class_counts": {
+          "train": {
+            "injured_or_dead_people": 3475,
+            "infrastructure_and_utility_damage": 3886,
+            "rescue_volunteering_or_donation_effort": 10125,
+            "sympathy_and_support": 4247,
+            "requests_or_urgent_needs": 1247,
+            "other_relevant_information": 5780,
+            "caution_and_advice": 2567,
+            "not_humanitarian": 2996,
+            "displaced_people_and_evacuations": 1904,
+            "missing_or_found_people": 170
+          },
+          "internal_validation": {
+            "injured_or_dead_people": 613,
+            "rescue_volunteering_or_donation_effort": 1787,
+            "sympathy_and_support": 750,
+            "other_relevant_information": 1020,
+            "infrastructure_and_utility_damage": 686,
+            "requests_or_urgent_needs": 220,
+            "caution_and_advice": 453,
+            "not_humanitarian": 529,
+            "displaced_people_and_evacuations": 336,
+            "missing_or_found_people": 30
+          },
+          "heldout": {
+            "rescue_volunteering_or_donation_effort": 2978,
+            "sympathy_and_support": 1250,
+            "infrastructure_and_utility_damage": 1143,
+            "requests_or_urgent_needs": 366,
+            "injured_or_dead_people": 1022,
+            "other_relevant_information": 1701,
+            "caution_and_advice": 754,
+            "not_humanitarian": 882,
+            "displaced_people_and_evacuations": 560,
+            "missing_or_found_people": 50
+          }
+        },
+        "training_and_validation_seconds": 45.599006567999936,
+        "cuda_peak_allocated_bytes": 87220224,
+        "epoch_hardware": [
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          }
+        ]
+      },
+      {
+        "context": {
+          "model": "textcnn",
+          "fold": 2,
+          "kind": "experiments",
+          "plan_digest": "094f04899a37739ef08df5118833ec0f6a4db9a0b8943ce5d8d15d7930d1dc66",
+          "dataset_revision": "559c1937679b0a1d249f87b2a5b26ea665929509",
+          "settings": {
+            "epochs": 12,
+            "learning_rate": 0.001,
+            "patience": 2,
+            "gradient_accumulation_steps": 1,
+            "mixed_precision": false,
+            "class_weighting": true,
+            "warmup_ratio": 0.0,
+            "seed": 44,
+            "max_grad_norm": null
+          },
+          "model_config": {
+            "batch_size": 64,
+            "learning_rate": 0.001,
+            "epochs": 12,
+            "embedding_dim": 128,
+            "filters_per_kernel": 128,
+            "kernel_sizes": [
+              3,
+              4,
+              5
+            ],
+            "dropout": 0.3,
+            "class_weighting": true,
+            "smoke_test": {
+              "train_samples": 512,
+              "validation_samples": 256,
+              "epochs": 2
+            },
+            "max_length": 128
+          },
+          "device": "cuda",
+          "batch_size": 64,
+          "max_length": 128,
+          "keep_best_checkpoint": false
+        },
+        "status": "completed",
+        "epochs_completed": 4,
+        "best_epoch": 2,
+        "internal_validation_macro_f1": 0.6691784973218058,
+        "metrics": {
+          "accuracy": 0.6828881001307678,
+          "macro_precision": 0.6698501130724412,
+          "macro_recall": 0.6890831735257482,
+          "macro_f1": 0.6733236602627836,
+          "weighted_f1": 0.6872750161636557
+        },
+        "per_class": {
+          "caution_and_advice": {
+            "precision": 0.6030927835051546,
+            "recall": 0.6198675496688741,
+            "f1": 0.6113651208360549,
+            "support": 755,
+            "roc_auc": 0.9390130846445597
+          },
+          "displaced_people_and_evacuations": {
+            "precision": 0.7737909516380655,
+            "recall": 0.8857142857142857,
+            "f1": 0.8259783513738551,
+            "support": 560,
+            "roc_auc": 0.9886762200444933
+          },
+          "infrastructure_and_utility_damage": {
+            "precision": 0.815625,
+            "recall": 0.6850393700787402,
+            "f1": 0.7446504992867332,
+            "support": 1143,
+            "roc_auc": 0.9665968894952649
+          },
+          "injured_or_dead_people": {
+            "precision": 0.9041372351160444,
+            "recall": 0.8767123287671232,
+            "f1": 0.8902136115250869,
+            "support": 1022,
+            "roc_auc": 0.9908059453687604
+          },
+          "missing_or_found_people": {
+            "precision": 0.6119402985074627,
+            "recall": 0.82,
+            "f1": 0.7008547008547008,
+            "support": 50,
+            "roc_auc": 0.9929898648648647
+          },
+          "not_humanitarian": {
+            "precision": 0.4634703196347032,
+            "recall": 0.4603174603174603,
+            "f1": 0.46188850967007966,
+            "support": 882,
+            "roc_auc": 0.8958778238494094
+          },
+          "other_relevant_information": {
+            "precision": 0.4411764705882353,
+            "recall": 0.49411764705882355,
+            "f1": 0.46614872364039955,
+            "support": 1700,
+            "roc_auc": 0.832080573735157
+          },
+          "requests_or_urgent_needs": {
+            "precision": 0.42829827915869984,
+            "recall": 0.6120218579234973,
+            "f1": 0.5039370078740157,
+            "support": 366,
+            "roc_auc": 0.9306061134540381
+          },
+          "rescue_volunteering_or_donation_effort": {
+            "precision": 0.7675941080196399,
+            "recall": 0.787441235728677,
+            "f1": 0.7773910160782364,
+            "support": 2978,
+            "roc_auc": 0.9371561655730706
+          },
+          "sympathy_and_support": {
+            "precision": 0.8893756845564075,
+            "recall": 0.6496,
+            "f1": 0.7508090614886731,
+            "support": 1250,
+            "roc_auc": 0.9477637055837563
+          }
+        },
+        "label_to_id": {
+          "caution_and_advice": 0,
+          "displaced_people_and_evacuations": 1,
+          "infrastructure_and_utility_damage": 2,
+          "injured_or_dead_people": 3,
+          "missing_or_found_people": 4,
+          "not_humanitarian": 5,
+          "other_relevant_information": 6,
+          "requests_or_urgent_needs": 7,
+          "rescue_volunteering_or_donation_effort": 8,
+          "sympathy_and_support": 9
+        },
+        "training_label_counts": {
+          "rescue_volunteering_or_donation_effort": 10125,
+          "sympathy_and_support": 4247,
+          "injured_or_dead_people": 3475,
+          "infrastructure_and_utility_damage": 3886,
+          "requests_or_urgent_needs": 1247,
+          "other_relevant_information": 5781,
+          "caution_and_advice": 2566,
+          "not_humanitarian": 2996,
+          "displaced_people_and_evacuations": 1904,
+          "missing_or_found_people": 170
+        },
+        "class_counts": {
+          "train": {
+            "rescue_volunteering_or_donation_effort": 10125,
+            "sympathy_and_support": 4247,
+            "injured_or_dead_people": 3475,
+            "infrastructure_and_utility_damage": 3886,
+            "requests_or_urgent_needs": 1247,
+            "other_relevant_information": 5781,
+            "caution_and_advice": 2566,
+            "not_humanitarian": 2996,
+            "displaced_people_and_evacuations": 1904,
+            "missing_or_found_people": 170
+          },
+          "internal_validation": {
+            "injured_or_dead_people": 613,
+            "rescue_volunteering_or_donation_effort": 1787,
+            "other_relevant_information": 1020,
+            "infrastructure_and_utility_damage": 686,
+            "sympathy_and_support": 750,
+            "requests_or_urgent_needs": 220,
+            "not_humanitarian": 529,
+            "caution_and_advice": 453,
+            "displaced_people_and_evacuations": 336,
+            "missing_or_found_people": 30
+          },
+          "heldout": {
+            "infrastructure_and_utility_damage": 1143,
+            "rescue_volunteering_or_donation_effort": 2978,
+            "sympathy_and_support": 1250,
+            "requests_or_urgent_needs": 366,
+            "injured_or_dead_people": 1022,
+            "other_relevant_information": 1700,
+            "not_humanitarian": 882,
+            "caution_and_advice": 755,
+            "displaced_people_and_evacuations": 560,
+            "missing_or_found_people": 50
+          }
+        },
+        "training_and_validation_seconds": 45.03804606799997,
+        "cuda_peak_allocated_bytes": 87052288,
+        "epoch_hardware": [
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          }
+        ]
+      },
+      {
+        "context": {
+          "model": "textcnn",
+          "fold": 3,
+          "kind": "experiments",
+          "plan_digest": "094f04899a37739ef08df5118833ec0f6a4db9a0b8943ce5d8d15d7930d1dc66",
+          "dataset_revision": "559c1937679b0a1d249f87b2a5b26ea665929509",
+          "settings": {
+            "epochs": 12,
+            "learning_rate": 0.001,
+            "patience": 2,
+            "gradient_accumulation_steps": 1,
+            "mixed_precision": false,
+            "class_weighting": true,
+            "warmup_ratio": 0.0,
+            "seed": 45,
+            "max_grad_norm": null
+          },
+          "model_config": {
+            "batch_size": 64,
+            "learning_rate": 0.001,
+            "epochs": 12,
+            "embedding_dim": 128,
+            "filters_per_kernel": 128,
+            "kernel_sizes": [
+              3,
+              4,
+              5
+            ],
+            "dropout": 0.3,
+            "class_weighting": true,
+            "smoke_test": {
+              "train_samples": 512,
+              "validation_samples": 256,
+              "epochs": 2
+            },
+            "max_length": 128
+          },
+          "device": "cuda",
+          "batch_size": 64,
+          "max_length": 128,
+          "keep_best_checkpoint": false
+        },
+        "status": "completed",
+        "epochs_completed": 4,
+        "best_epoch": 2,
+        "internal_validation_macro_f1": 0.6822299164839333,
+        "metrics": {
+          "accuracy": 0.675478748248482,
+          "macro_precision": 0.6712662678076058,
+          "macro_recall": 0.6855953619498083,
+          "macro_f1": 0.6634911277228376,
+          "weighted_f1": 0.6857777816837128
+        },
+        "per_class": {
+          "caution_and_advice": {
+            "precision": 0.6601941747572816,
+            "recall": 0.5403973509933775,
+            "f1": 0.5943190094683175,
+            "support": 755,
+            "roc_auc": 0.9392138174315285
+          },
+          "displaced_people_and_evacuations": {
+            "precision": 0.7772435897435898,
+            "recall": 0.8660714285714286,
+            "f1": 0.8192567567567568,
+            "support": 560,
+            "roc_auc": 0.98029483207773
+          },
+          "infrastructure_and_utility_damage": {
+            "precision": 0.7427184466019418,
+            "recall": 0.8031496062992126,
+            "f1": 0.7717528373266078,
+            "support": 1143,
+            "roc_auc": 0.9678912756696043
+          },
+          "injured_or_dead_people": {
+            "precision": 0.8867562380038387,
+            "recall": 0.9041095890410958,
+            "f1": 0.8953488372093024,
+            "support": 1022,
+            "roc_auc": 0.9887029399478134
+          },
+          "missing_or_found_people": {
+            "precision": 0.725,
+            "recall": 0.58,
+            "f1": 0.6444444444444445,
+            "support": 50,
+            "roc_auc": 0.9791590802440169
+          },
+          "not_humanitarian": {
+            "precision": 0.43582375478927204,
+            "recall": 0.5164585698070374,
+            "f1": 0.4727272727272727,
+            "support": 881,
+            "roc_auc": 0.8921333286500757
+          },
+          "other_relevant_information": {
+            "precision": 0.46540508574807804,
+            "recall": 0.46294117647058824,
+            "f1": 0.46416986139781774,
+            "support": 1700,
+            "roc_auc": 0.8418149067511513
+          },
+          "requests_or_urgent_needs": {
+            "precision": 0.2947799385875128,
+            "recall": 0.784741144414169,
+            "f1": 0.42857142857142855,
+            "support": 367,
+            "roc_auc": 0.9378708112658625
+          },
+          "rescue_volunteering_or_donation_effort": {
+            "precision": 0.8457731958762886,
+            "recall": 0.6887172599059772,
+            "f1": 0.759207847492134,
+            "support": 2978,
+            "roc_auc": 0.9392784478870676
+          },
+          "sympathy_and_support": {
+            "precision": 0.878968253968254,
+            "recall": 0.7093674939951962,
+            "f1": 0.7851129818342933,
+            "support": 1249,
+            "roc_auc": 0.9537890888006514
+          }
+        },
+        "label_to_id": {
+          "caution_and_advice": 0,
+          "displaced_people_and_evacuations": 1,
+          "infrastructure_and_utility_damage": 2,
+          "injured_or_dead_people": 3,
+          "missing_or_found_people": 4,
+          "not_humanitarian": 5,
+          "other_relevant_information": 6,
+          "requests_or_urgent_needs": 7,
+          "rescue_volunteering_or_donation_effort": 8,
+          "sympathy_and_support": 9
+        },
+        "training_label_counts": {
+          "injured_or_dead_people": 3475,
+          "sympathy_and_support": 4248,
+          "infrastructure_and_utility_damage": 3886,
+          "rescue_volunteering_or_donation_effort": 10125,
+          "requests_or_urgent_needs": 1246,
+          "other_relevant_information": 5781,
+          "caution_and_advice": 2566,
+          "not_humanitarian": 2997,
+          "displaced_people_and_evacuations": 1904,
+          "missing_or_found_people": 170
+        },
+        "class_counts": {
+          "train": {
+            "injured_or_dead_people": 3475,
+            "sympathy_and_support": 4248,
+            "infrastructure_and_utility_damage": 3886,
+            "rescue_volunteering_or_donation_effort": 10125,
+            "requests_or_urgent_needs": 1246,
+            "other_relevant_information": 5781,
+            "caution_and_advice": 2566,
+            "not_humanitarian": 2997,
+            "displaced_people_and_evacuations": 1904,
+            "missing_or_found_people": 170
+          },
+          "internal_validation": {
+            "rescue_volunteering_or_donation_effort": 1787,
+            "injured_or_dead_people": 613,
+            "sympathy_and_support": 750,
+            "other_relevant_information": 1020,
+            "infrastructure_and_utility_damage": 686,
+            "requests_or_urgent_needs": 220,
+            "not_humanitarian": 529,
+            "caution_and_advice": 453,
+            "displaced_people_and_evacuations": 336,
+            "missing_or_found_people": 30
+          },
+          "heldout": {
+            "rescue_volunteering_or_donation_effort": 2978,
+            "infrastructure_and_utility_damage": 1143,
+            "sympathy_and_support": 1249,
+            "injured_or_dead_people": 1022,
+            "other_relevant_information": 1700,
+            "requests_or_urgent_needs": 367,
+            "caution_and_advice": 755,
+            "not_humanitarian": 881,
+            "displaced_people_and_evacuations": 560,
+            "missing_or_found_people": 50
+          }
+        },
+        "training_and_validation_seconds": 43.95331943499991,
+        "cuda_peak_allocated_bytes": 87033856,
+        "epoch_hardware": [
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          }
+        ]
+      },
+      {
+        "context": {
+          "model": "textcnn",
+          "fold": 4,
+          "kind": "experiments",
+          "plan_digest": "094f04899a37739ef08df5118833ec0f6a4db9a0b8943ce5d8d15d7930d1dc66",
+          "dataset_revision": "559c1937679b0a1d249f87b2a5b26ea665929509",
+          "settings": {
+            "epochs": 12,
+            "learning_rate": 0.001,
+            "patience": 2,
+            "gradient_accumulation_steps": 1,
+            "mixed_precision": false,
+            "class_weighting": true,
+            "warmup_ratio": 0.0,
+            "seed": 46,
+            "max_grad_norm": null
+          },
+          "model_config": {
+            "batch_size": 64,
+            "learning_rate": 0.001,
+            "epochs": 12,
+            "embedding_dim": 128,
+            "filters_per_kernel": 128,
+            "kernel_sizes": [
+              3,
+              4,
+              5
+            ],
+            "dropout": 0.3,
+            "class_weighting": true,
+            "smoke_test": {
+              "train_samples": 512,
+              "validation_samples": 256,
+              "epochs": 2
+            },
+            "max_length": 128
+          },
+          "device": "cuda",
+          "batch_size": 64,
+          "max_length": 128,
+          "keep_best_checkpoint": false
+        },
+        "status": "completed",
+        "epochs_completed": 8,
+        "best_epoch": 6,
+        "internal_validation_macro_f1": 0.6925621391077968,
+        "metrics": {
+          "accuracy": 0.7018215787015414,
+          "macro_precision": 0.674533273019337,
+          "macro_recall": 0.6763495373480563,
+          "macro_f1": 0.6708515332232574,
+          "weighted_f1": 0.706444421770589
+        },
+        "per_class": {
+          "caution_and_advice": {
+            "precision": 0.6166666666666667,
+            "recall": 0.5880794701986755,
+            "f1": 0.6020338983050847,
+            "support": 755,
+            "roc_auc": 0.9416529002629038
+          },
+          "displaced_people_and_evacuations": {
+            "precision": 0.8849056603773585,
+            "recall": 0.8375,
+            "f1": 0.8605504587155963,
+            "support": 560,
+            "roc_auc": 0.9832024924311765
+          },
+          "infrastructure_and_utility_damage": {
+            "precision": 0.8080495356037152,
+            "recall": 0.6850393700787402,
+            "f1": 0.7414772727272727,
+            "support": 1143,
+            "roc_auc": 0.9643853083518293
+          },
+          "injured_or_dead_people": {
+            "precision": 0.8659003831417624,
+            "recall": 0.8845401174168297,
+            "f1": 0.8751210067763795,
+            "support": 1022,
+            "roc_auc": 0.9890007362551393
+          },
+          "missing_or_found_people": {
+            "precision": 0.4605263157894737,
+            "recall": 0.7,
+            "f1": 0.5555555555555556,
+            "support": 50,
+            "roc_auc": 0.9550183012670108
+          },
+          "not_humanitarian": {
+            "precision": 0.46206225680933855,
+            "recall": 0.5391600454029511,
+            "f1": 0.49764274489261395,
+            "support": 881,
+            "roc_auc": 0.901396589047832
+          },
+          "other_relevant_information": {
+            "precision": 0.45645491803278687,
+            "recall": 0.5241176470588236,
+            "f1": 0.4879518072289157,
+            "support": 1700,
+            "roc_auc": 0.8438185975111866
+          },
+          "requests_or_urgent_needs": {
+            "precision": 0.5087209302325582,
+            "recall": 0.4768392370572207,
+            "f1": 0.49226441631504925,
+            "support": 367,
+            "roc_auc": 0.9308445390488148
+          },
+          "rescue_volunteering_or_donation_effort": {
+            "precision": 0.8102766798418972,
+            "recall": 0.8260577568838147,
+            "f1": 0.8180911207183239,
+            "support": 2978,
+            "roc_auc": 0.952031193247266
+          },
+          "sympathy_and_support": {
+            "precision": 0.8717693836978131,
+            "recall": 0.7021617293835068,
+            "f1": 0.7778270509977827,
+            "support": 1249,
+            "roc_auc": 0.9465171968369958
+          }
+        },
+        "label_to_id": {
+          "caution_and_advice": 0,
+          "displaced_people_and_evacuations": 1,
+          "infrastructure_and_utility_damage": 2,
+          "injured_or_dead_people": 3,
+          "missing_or_found_people": 4,
+          "not_humanitarian": 5,
+          "other_relevant_information": 6,
+          "requests_or_urgent_needs": 7,
+          "rescue_volunteering_or_donation_effort": 8,
+          "sympathy_and_support": 9
+        },
+        "training_label_counts": {
+          "injured_or_dead_people": 3475,
+          "rescue_volunteering_or_donation_effort": 10125,
+          "sympathy_and_support": 4248,
+          "infrastructure_and_utility_damage": 3886,
+          "requests_or_urgent_needs": 1246,
+          "other_relevant_information": 5781,
+          "caution_and_advice": 2566,
+          "not_humanitarian": 2997,
+          "displaced_people_and_evacuations": 1904,
+          "missing_or_found_people": 170
+        },
+        "class_counts": {
+          "train": {
+            "injured_or_dead_people": 3475,
+            "rescue_volunteering_or_donation_effort": 10125,
+            "sympathy_and_support": 4248,
+            "infrastructure_and_utility_damage": 3886,
+            "requests_or_urgent_needs": 1246,
+            "other_relevant_information": 5781,
+            "caution_and_advice": 2566,
+            "not_humanitarian": 2997,
+            "displaced_people_and_evacuations": 1904,
+            "missing_or_found_people": 170
+          },
+          "internal_validation": {
+            "infrastructure_and_utility_damage": 686,
+            "requests_or_urgent_needs": 220,
+            "injured_or_dead_people": 613,
+            "sympathy_and_support": 750,
+            "rescue_volunteering_or_donation_effort": 1787,
+            "other_relevant_information": 1020,
+            "caution_and_advice": 453,
+            "displaced_people_and_evacuations": 336,
+            "not_humanitarian": 529,
+            "missing_or_found_people": 30
+          },
+          "heldout": {
+            "injured_or_dead_people": 1022,
+            "rescue_volunteering_or_donation_effort": 2978,
+            "infrastructure_and_utility_damage": 1143,
+            "sympathy_and_support": 1249,
+            "requests_or_urgent_needs": 367,
+            "other_relevant_information": 1700,
+            "caution_and_advice": 755,
+            "not_humanitarian": 881,
+            "displaced_people_and_evacuations": 560,
+            "missing_or_found_people": 50
+          }
+        },
+        "training_and_validation_seconds": 87.84003707799968,
+        "cuda_peak_allocated_bytes": 86728704,
+        "epoch_hardware": [
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          }
+        ]
+      },
+      {
+        "context": {
+          "model": "textcnn",
+          "fold": 5,
+          "kind": "experiments",
+          "plan_digest": "094f04899a37739ef08df5118833ec0f6a4db9a0b8943ce5d8d15d7930d1dc66",
+          "dataset_revision": "559c1937679b0a1d249f87b2a5b26ea665929509",
+          "settings": {
+            "epochs": 12,
+            "learning_rate": 0.001,
+            "patience": 2,
+            "gradient_accumulation_steps": 1,
+            "mixed_precision": false,
+            "class_weighting": true,
+            "warmup_ratio": 0.0,
+            "seed": 47,
+            "max_grad_norm": null
+          },
+          "model_config": {
+            "batch_size": 64,
+            "learning_rate": 0.001,
+            "epochs": 12,
+            "embedding_dim": 128,
+            "filters_per_kernel": 128,
+            "kernel_sizes": [
+              3,
+              4,
+              5
+            ],
+            "dropout": 0.3,
+            "class_weighting": true,
+            "smoke_test": {
+              "train_samples": 512,
+              "validation_samples": 256,
+              "epochs": 2
+            },
+            "max_length": 128
+          },
+          "device": "cuda",
+          "batch_size": 64,
+          "max_length": 128,
+          "keep_best_checkpoint": false
+        },
+        "status": "completed",
+        "epochs_completed": 10,
+        "best_epoch": 8,
+        "internal_validation_macro_f1": 0.6735270910163621,
+        "metrics": {
+          "accuracy": 0.700887435777674,
+          "macro_precision": 0.6673958537412705,
+          "macro_recall": 0.6869768008820344,
+          "macro_f1": 0.6763093518794963,
+          "weighted_f1": 0.6995898014497571
+        },
+        "per_class": {
+          "caution_and_advice": {
+            "precision": 0.6066838046272494,
+            "recall": 0.6251655629139072,
+            "f1": 0.6157860404435747,
+            "support": 755,
+            "roc_auc": 0.9368992645345935
+          },
+          "displaced_people_and_evacuations": {
+            "precision": 0.8160136286201022,
+            "recall": 0.8553571428571428,
+            "f1": 0.8352223190932868,
+            "support": 560,
+            "roc_auc": 0.9813237520242202
+          },
+          "infrastructure_and_utility_damage": {
+            "precision": 0.75,
+            "recall": 0.7716535433070866,
+            "f1": 0.7606727037516171,
+            "support": 1143,
+            "roc_auc": 0.9618154429085823
+          },
+          "injured_or_dead_people": {
+            "precision": 0.8499095840867993,
+            "recall": 0.9197651663405088,
+            "f1": 0.8834586466165414,
+            "support": 1022,
+            "roc_auc": 0.9878957472423779
+          },
+          "missing_or_found_people": {
+            "precision": 0.6,
+            "recall": 0.66,
+            "f1": 0.6285714285714286,
+            "support": 50,
+            "roc_auc": 0.9688822149225715
+          },
+          "not_humanitarian": {
+            "precision": 0.4524752475247525,
+            "recall": 0.5187287173666288,
+            "f1": 0.4833421470121629,
+            "support": 881,
+            "roc_auc": 0.8947584178476486
+          },
+          "other_relevant_information": {
+            "precision": 0.4795244385733157,
+            "recall": 0.42705882352941177,
+            "f1": 0.4517734909769757,
+            "support": 1700,
+            "roc_auc": 0.840670738478623
+          },
+          "requests_or_urgent_needs": {
+            "precision": 0.53125,
+            "recall": 0.5095367847411444,
+            "f1": 0.5201668984700973,
+            "support": 367,
+            "roc_auc": 0.9278682967997752
+          },
+          "rescue_volunteering_or_donation_effort": {
+            "precision": 0.8274635361081466,
+            "recall": 0.781061114842176,
+            "f1": 0.803593021247193,
+            "support": 2978,
+            "roc_auc": 0.9518211633163713
+          },
+          "sympathy_and_support": {
+            "precision": 0.7606382978723404,
+            "recall": 0.8014411529223379,
+            "f1": 0.7805068226120858,
+            "support": 1249,
+            "roc_auc": 0.9590973116902998
+          }
+        },
+        "label_to_id": {
+          "caution_and_advice": 0,
+          "displaced_people_and_evacuations": 1,
+          "infrastructure_and_utility_damage": 2,
+          "injured_or_dead_people": 3,
+          "missing_or_found_people": 4,
+          "not_humanitarian": 5,
+          "other_relevant_information": 6,
+          "requests_or_urgent_needs": 7,
+          "rescue_volunteering_or_donation_effort": 8,
+          "sympathy_and_support": 9
+        },
+        "training_label_counts": {
+          "rescue_volunteering_or_donation_effort": 10125,
+          "infrastructure_and_utility_damage": 3886,
+          "injured_or_dead_people": 3475,
+          "sympathy_and_support": 4248,
+          "requests_or_urgent_needs": 1246,
+          "other_relevant_information": 5781,
+          "caution_and_advice": 2566,
+          "not_humanitarian": 2997,
+          "displaced_people_and_evacuations": 1904,
+          "missing_or_found_people": 170
+        },
+        "class_counts": {
+          "train": {
+            "rescue_volunteering_or_donation_effort": 10125,
+            "infrastructure_and_utility_damage": 3886,
+            "injured_or_dead_people": 3475,
+            "sympathy_and_support": 4248,
+            "requests_or_urgent_needs": 1246,
+            "other_relevant_information": 5781,
+            "caution_and_advice": 2566,
+            "not_humanitarian": 2997,
+            "displaced_people_and_evacuations": 1904,
+            "missing_or_found_people": 170
+          },
+          "internal_validation": {
+            "sympathy_and_support": 750,
+            "rescue_volunteering_or_donation_effort": 1787,
+            "infrastructure_and_utility_damage": 686,
+            "requests_or_urgent_needs": 220,
+            "injured_or_dead_people": 613,
+            "not_humanitarian": 529,
+            "caution_and_advice": 453,
+            "other_relevant_information": 1020,
+            "displaced_people_and_evacuations": 336,
+            "missing_or_found_people": 30
+          },
+          "heldout": {
+            "injured_or_dead_people": 1022,
+            "rescue_volunteering_or_donation_effort": 2978,
+            "requests_or_urgent_needs": 367,
+            "infrastructure_and_utility_damage": 1143,
+            "sympathy_and_support": 1249,
+            "other_relevant_information": 1700,
+            "caution_and_advice": 755,
+            "not_humanitarian": 881,
+            "displaced_people_and_evacuations": 560,
+            "missing_or_found_people": 50
+          }
+        },
+        "training_and_validation_seconds": 113.52100609800004,
+        "cuda_peak_allocated_bytes": 87302144,
+        "epoch_hardware": [
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          }
+        ]
+      }
+    ],
+    "bilstm": [
+      {
+        "context": {
+          "model": "bilstm",
+          "fold": 1,
+          "kind": "experiments",
+          "plan_digest": "094f04899a37739ef08df5118833ec0f6a4db9a0b8943ce5d8d15d7930d1dc66",
+          "dataset_revision": "559c1937679b0a1d249f87b2a5b26ea665929509",
+          "settings": {
+            "epochs": 12,
+            "learning_rate": 0.001,
+            "patience": 2,
+            "gradient_accumulation_steps": 1,
+            "mixed_precision": false,
+            "class_weighting": true,
+            "warmup_ratio": 0.0,
+            "seed": 43,
+            "max_grad_norm": null
+          },
+          "model_config": {
+            "batch_size": 64,
+            "learning_rate": 0.001,
+            "epochs": 12,
+            "embedding_dim": 128,
+            "hidden_dim": 128,
+            "num_layers": 1,
+            "dropout": 0.3,
+            "class_weighting": true,
+            "smoke_test": {
+              "train_samples": 512,
+              "validation_samples": 256,
+              "epochs": 2
+            },
+            "max_length": 128
+          },
+          "device": "cuda",
+          "batch_size": 64,
+          "max_length": 128,
+          "keep_best_checkpoint": false
+        },
+        "status": "completed",
+        "epochs_completed": 6,
+        "best_epoch": 4,
+        "internal_validation_macro_f1": 0.680899497437829,
+        "metrics": {
+          "accuracy": 0.6976461797123108,
+          "macro_precision": 0.6810762364841285,
+          "macro_recall": 0.7239224473501158,
+          "macro_f1": 0.6936962938857101,
+          "weighted_f1": 0.7010771729787862
+        },
+        "per_class": {
+          "caution_and_advice": {
+            "precision": 0.6096938775510204,
+            "recall": 0.6339522546419099,
+            "f1": 0.6215864759427828,
+            "support": 754,
+            "roc_auc": 0.9413676362721436
+          },
+          "displaced_people_and_evacuations": {
+            "precision": 0.8204283360790774,
+            "recall": 0.8892857142857142,
+            "f1": 0.8534704370179949,
+            "support": 560,
+            "roc_auc": 0.9852482329419052
+          },
+          "infrastructure_and_utility_damage": {
+            "precision": 0.7252321981424149,
+            "recall": 0.8197725284339458,
+            "f1": 0.7696098562628336,
+            "support": 1143,
+            "roc_auc": 0.9666946891494256
+          },
+          "injured_or_dead_people": {
+            "precision": 0.8879392212725546,
+            "recall": 0.9148727984344422,
+            "f1": 0.9012048192771084,
+            "support": 1022,
+            "roc_auc": 0.9891162496130159
+          },
+          "missing_or_found_people": {
+            "precision": 0.75,
+            "recall": 0.78,
+            "f1": 0.7647058823529411,
+            "support": 50,
+            "roc_auc": 0.9982225975975976
+          },
+          "not_humanitarian": {
+            "precision": 0.4541595925297114,
+            "recall": 0.6065759637188208,
+            "f1": 0.5194174757281553,
+            "support": 882,
+            "roc_auc": 0.9055344009210634
+          },
+          "other_relevant_information": {
+            "precision": 0.5025716385011021,
+            "recall": 0.4021164021164021,
+            "f1": 0.44676681907250165,
+            "support": 1701,
+            "roc_auc": 0.8464497318590724
+          },
+          "requests_or_urgent_needs": {
+            "precision": 0.3627586206896552,
+            "recall": 0.7185792349726776,
+            "f1": 0.4821264894592117,
+            "support": 366,
+            "roc_auc": 0.9424350762596316
+          },
+          "rescue_volunteering_or_donation_effort": {
+            "precision": 0.8474775127102073,
+            "recall": 0.7276695768972464,
+            "f1": 0.7830171635049684,
+            "support": 2978,
+            "roc_auc": 0.9520591914898351
+          },
+          "sympathy_and_support": {
+            "precision": 0.8505013673655424,
+            "recall": 0.7464,
+            "f1": 0.7950575202386024,
+            "support": 1250,
+            "roc_auc": 0.9570424703891711
+          }
+        },
+        "label_to_id": {
+          "caution_and_advice": 0,
+          "displaced_people_and_evacuations": 1,
+          "infrastructure_and_utility_damage": 2,
+          "injured_or_dead_people": 3,
+          "missing_or_found_people": 4,
+          "not_humanitarian": 5,
+          "other_relevant_information": 6,
+          "requests_or_urgent_needs": 7,
+          "rescue_volunteering_or_donation_effort": 8,
+          "sympathy_and_support": 9
+        },
+        "training_label_counts": {
+          "injured_or_dead_people": 3475,
+          "infrastructure_and_utility_damage": 3886,
+          "rescue_volunteering_or_donation_effort": 10125,
+          "sympathy_and_support": 4247,
+          "requests_or_urgent_needs": 1247,
+          "other_relevant_information": 5780,
+          "caution_and_advice": 2567,
+          "not_humanitarian": 2996,
+          "displaced_people_and_evacuations": 1904,
+          "missing_or_found_people": 170
+        },
+        "class_counts": {
+          "train": {
+            "injured_or_dead_people": 3475,
+            "infrastructure_and_utility_damage": 3886,
+            "rescue_volunteering_or_donation_effort": 10125,
+            "sympathy_and_support": 4247,
+            "requests_or_urgent_needs": 1247,
+            "other_relevant_information": 5780,
+            "caution_and_advice": 2567,
+            "not_humanitarian": 2996,
+            "displaced_people_and_evacuations": 1904,
+            "missing_or_found_people": 170
+          },
+          "internal_validation": {
+            "injured_or_dead_people": 613,
+            "rescue_volunteering_or_donation_effort": 1787,
+            "sympathy_and_support": 750,
+            "other_relevant_information": 1020,
+            "infrastructure_and_utility_damage": 686,
+            "requests_or_urgent_needs": 220,
+            "caution_and_advice": 453,
+            "not_humanitarian": 529,
+            "displaced_people_and_evacuations": 336,
+            "missing_or_found_people": 30
+          },
+          "heldout": {
+            "rescue_volunteering_or_donation_effort": 2978,
+            "sympathy_and_support": 1250,
+            "infrastructure_and_utility_damage": 1143,
+            "requests_or_urgent_needs": 366,
+            "injured_or_dead_people": 1022,
+            "other_relevant_information": 1701,
+            "caution_and_advice": 754,
+            "not_humanitarian": 882,
+            "displaced_people_and_evacuations": 560,
+            "missing_or_found_people": 50
+          }
+        },
+        "training_and_validation_seconds": 85.90386405699996,
+        "cuda_peak_allocated_bytes": 98520576,
+        "epoch_hardware": [
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          }
+        ]
+      },
+      {
+        "context": {
+          "model": "bilstm",
+          "fold": 2,
+          "kind": "experiments",
+          "plan_digest": "094f04899a37739ef08df5118833ec0f6a4db9a0b8943ce5d8d15d7930d1dc66",
+          "dataset_revision": "559c1937679b0a1d249f87b2a5b26ea665929509",
+          "settings": {
+            "epochs": 12,
+            "learning_rate": 0.001,
+            "patience": 2,
+            "gradient_accumulation_steps": 1,
+            "mixed_precision": false,
+            "class_weighting": true,
+            "warmup_ratio": 0.0,
+            "seed": 44,
+            "max_grad_norm": null
+          },
+          "model_config": {
+            "batch_size": 64,
+            "learning_rate": 0.001,
+            "epochs": 12,
+            "embedding_dim": 128,
+            "hidden_dim": 128,
+            "num_layers": 1,
+            "dropout": 0.3,
+            "class_weighting": true,
+            "smoke_test": {
+              "train_samples": 512,
+              "validation_samples": 256,
+              "epochs": 2
+            },
+            "max_length": 128
+          },
+          "device": "cuda",
+          "batch_size": 64,
+          "max_length": 128,
+          "keep_best_checkpoint": false
+        },
+        "status": "completed",
+        "epochs_completed": 9,
+        "best_epoch": 7,
+        "internal_validation_macro_f1": 0.6967373715713915,
+        "metrics": {
+          "accuracy": 0.7088548477489258,
+          "macro_precision": 0.6813172591382689,
+          "macro_recall": 0.7218792577740457,
+          "macro_f1": 0.6983858715754835,
+          "weighted_f1": 0.7099187271126761
+        },
+        "per_class": {
+          "caution_and_advice": {
+            "precision": 0.6099378881987577,
+            "recall": 0.6503311258278146,
+            "f1": 0.6294871794871795,
+            "support": 755,
+            "roc_auc": 0.9448476342022932
+          },
+          "displaced_people_and_evacuations": {
+            "precision": 0.8606271777003485,
+            "recall": 0.8821428571428571,
+            "f1": 0.8712522045855379,
+            "support": 560,
+            "roc_auc": 0.9867009518177466
+          },
+          "infrastructure_and_utility_damage": {
+            "precision": 0.7708688245315162,
+            "recall": 0.7917760279965005,
+            "f1": 0.781182563659905,
+            "support": 1143,
+            "roc_auc": 0.9642513445622706
+          },
+          "injured_or_dead_people": {
+            "precision": 0.8955938697318008,
+            "recall": 0.9148727984344422,
+            "f1": 0.9051306873184899,
+            "support": 1022,
+            "roc_auc": 0.9917357175594178
+          },
+          "missing_or_found_people": {
+            "precision": 0.6612903225806451,
+            "recall": 0.82,
+            "f1": 0.7321428571428571,
+            "support": 50,
+            "roc_auc": 0.9914114114114114
+          },
+          "not_humanitarian": {
+            "precision": 0.4911550468262227,
+            "recall": 0.5351473922902494,
+            "f1": 0.5122083559413999,
+            "support": 882,
+            "roc_auc": 0.9044472973771486
+          },
+          "other_relevant_information": {
+            "precision": 0.5036018336607727,
+            "recall": 0.45235294117647057,
+            "f1": 0.4766036566470406,
+            "support": 1700,
+            "roc_auc": 0.8445710702668809
+          },
+          "requests_or_urgent_needs": {
+            "precision": 0.43097014925373134,
+            "recall": 0.6311475409836066,
+            "f1": 0.5121951219512195,
+            "support": 366,
+            "roc_auc": 0.938619452283561
+          },
+          "rescue_volunteering_or_donation_effort": {
+            "precision": 0.8316939890710382,
+            "recall": 0.7666218938885158,
+            "f1": 0.7978333042110781,
+            "support": 2978,
+            "roc_auc": 0.9493520982720768
+          },
+          "sympathy_and_support": {
+            "precision": 0.7574334898278561,
+            "recall": 0.7744,
+            "f1": 0.7658227848101266,
+            "support": 1250,
+            "roc_auc": 0.9546881556683589
+          }
+        },
+        "label_to_id": {
+          "caution_and_advice": 0,
+          "displaced_people_and_evacuations": 1,
+          "infrastructure_and_utility_damage": 2,
+          "injured_or_dead_people": 3,
+          "missing_or_found_people": 4,
+          "not_humanitarian": 5,
+          "other_relevant_information": 6,
+          "requests_or_urgent_needs": 7,
+          "rescue_volunteering_or_donation_effort": 8,
+          "sympathy_and_support": 9
+        },
+        "training_label_counts": {
+          "rescue_volunteering_or_donation_effort": 10125,
+          "sympathy_and_support": 4247,
+          "injured_or_dead_people": 3475,
+          "infrastructure_and_utility_damage": 3886,
+          "requests_or_urgent_needs": 1247,
+          "other_relevant_information": 5781,
+          "caution_and_advice": 2566,
+          "not_humanitarian": 2996,
+          "displaced_people_and_evacuations": 1904,
+          "missing_or_found_people": 170
+        },
+        "class_counts": {
+          "train": {
+            "rescue_volunteering_or_donation_effort": 10125,
+            "sympathy_and_support": 4247,
+            "injured_or_dead_people": 3475,
+            "infrastructure_and_utility_damage": 3886,
+            "requests_or_urgent_needs": 1247,
+            "other_relevant_information": 5781,
+            "caution_and_advice": 2566,
+            "not_humanitarian": 2996,
+            "displaced_people_and_evacuations": 1904,
+            "missing_or_found_people": 170
+          },
+          "internal_validation": {
+            "injured_or_dead_people": 613,
+            "rescue_volunteering_or_donation_effort": 1787,
+            "other_relevant_information": 1020,
+            "infrastructure_and_utility_damage": 686,
+            "sympathy_and_support": 750,
+            "requests_or_urgent_needs": 220,
+            "not_humanitarian": 529,
+            "caution_and_advice": 453,
+            "displaced_people_and_evacuations": 336,
+            "missing_or_found_people": 30
+          },
+          "heldout": {
+            "infrastructure_and_utility_damage": 1143,
+            "rescue_volunteering_or_donation_effort": 2978,
+            "sympathy_and_support": 1250,
+            "requests_or_urgent_needs": 366,
+            "injured_or_dead_people": 1022,
+            "other_relevant_information": 1700,
+            "not_humanitarian": 882,
+            "caution_and_advice": 755,
+            "displaced_people_and_evacuations": 560,
+            "missing_or_found_people": 50
+          }
+        },
+        "training_and_validation_seconds": 126.02725245700003,
+        "cuda_peak_allocated_bytes": 99522048,
+        "epoch_hardware": [
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          }
+        ]
+      },
+      {
+        "context": {
+          "model": "bilstm",
+          "fold": 3,
+          "kind": "experiments",
+          "plan_digest": "094f04899a37739ef08df5118833ec0f6a4db9a0b8943ce5d8d15d7930d1dc66",
+          "dataset_revision": "559c1937679b0a1d249f87b2a5b26ea665929509",
+          "settings": {
+            "epochs": 12,
+            "learning_rate": 0.001,
+            "patience": 2,
+            "gradient_accumulation_steps": 1,
+            "mixed_precision": false,
+            "class_weighting": true,
+            "warmup_ratio": 0.0,
+            "seed": 45,
+            "max_grad_norm": null
+          },
+          "model_config": {
+            "batch_size": 64,
+            "learning_rate": 0.001,
+            "epochs": 12,
+            "embedding_dim": 128,
+            "hidden_dim": 128,
+            "num_layers": 1,
+            "dropout": 0.3,
+            "class_weighting": true,
+            "smoke_test": {
+              "train_samples": 512,
+              "validation_samples": 256,
+              "epochs": 2
+            },
+            "max_length": 128
+          },
+          "device": "cuda",
+          "batch_size": 64,
+          "max_length": 128,
+          "keep_best_checkpoint": false
+        },
+        "status": "completed",
+        "epochs_completed": 8,
+        "best_epoch": 6,
+        "internal_validation_macro_f1": 0.6963860781449748,
+        "metrics": {
+          "accuracy": 0.7195702942550211,
+          "macro_precision": 0.6901944418287533,
+          "macro_recall": 0.7161010979124173,
+          "macro_f1": 0.7002600584742215,
+          "weighted_f1": 0.7185383220703093
+        },
+        "per_class": {
+          "caution_and_advice": {
+            "precision": 0.6216216216216216,
+            "recall": 0.609271523178808,
+            "f1": 0.6153846153846154,
+            "support": 755,
+            "roc_auc": 0.9425974907650837
+          },
+          "displaced_people_and_evacuations": {
+            "precision": 0.8447971781305115,
+            "recall": 0.8553571428571428,
+            "f1": 0.8500443655723159,
+            "support": 560,
+            "roc_auc": 0.9845205238329932
+          },
+          "infrastructure_and_utility_damage": {
+            "precision": 0.7714762301918265,
+            "recall": 0.8092738407699037,
+            "f1": 0.7899231426131511,
+            "support": 1143,
+            "roc_auc": 0.9695593504691855
+          },
+          "injured_or_dead_people": {
+            "precision": 0.905284147557328,
+            "recall": 0.8884540117416829,
+            "f1": 0.8967901234567901,
+            "support": 1022,
+            "roc_auc": 0.9858427008983203
+          },
+          "missing_or_found_people": {
+            "precision": 0.6851851851851852,
+            "recall": 0.74,
+            "f1": 0.7115384615384616,
+            "support": 50,
+            "roc_auc": 0.9723115908024402
+          },
+          "not_humanitarian": {
+            "precision": 0.49405940594059405,
+            "recall": 0.5664018161180476,
+            "f1": 0.5277630883130618,
+            "support": 881,
+            "roc_auc": 0.9114277342522378
+          },
+          "other_relevant_information": {
+            "precision": 0.5205776173285198,
+            "recall": 0.42411764705882354,
+            "f1": 0.4674230145867099,
+            "support": 1700,
+            "roc_auc": 0.8489690694712089
+          },
+          "requests_or_urgent_needs": {
+            "precision": 0.44341372912801486,
+            "recall": 0.6512261580381471,
+            "f1": 0.5275938189845475,
+            "support": 367,
+            "roc_auc": 0.933668700906631
+          },
+          "rescue_volunteering_or_donation_effort": {
+            "precision": 0.8292517006802721,
+            "recall": 0.8186702484889188,
+            "f1": 0.8239270023656641,
+            "support": 2978,
+            "roc_auc": 0.9555614387306666
+          },
+          "sympathy_and_support": {
+            "precision": 0.7862776025236593,
+            "recall": 0.7982385908726981,
+            "f1": 0.7922129519268971,
+            "support": 1249,
+            "roc_auc": 0.9644141709306532
+          }
+        },
+        "label_to_id": {
+          "caution_and_advice": 0,
+          "displaced_people_and_evacuations": 1,
+          "infrastructure_and_utility_damage": 2,
+          "injured_or_dead_people": 3,
+          "missing_or_found_people": 4,
+          "not_humanitarian": 5,
+          "other_relevant_information": 6,
+          "requests_or_urgent_needs": 7,
+          "rescue_volunteering_or_donation_effort": 8,
+          "sympathy_and_support": 9
+        },
+        "training_label_counts": {
+          "injured_or_dead_people": 3475,
+          "sympathy_and_support": 4248,
+          "infrastructure_and_utility_damage": 3886,
+          "rescue_volunteering_or_donation_effort": 10125,
+          "requests_or_urgent_needs": 1246,
+          "other_relevant_information": 5781,
+          "caution_and_advice": 2566,
+          "not_humanitarian": 2997,
+          "displaced_people_and_evacuations": 1904,
+          "missing_or_found_people": 170
+        },
+        "class_counts": {
+          "train": {
+            "injured_or_dead_people": 3475,
+            "sympathy_and_support": 4248,
+            "infrastructure_and_utility_damage": 3886,
+            "rescue_volunteering_or_donation_effort": 10125,
+            "requests_or_urgent_needs": 1246,
+            "other_relevant_information": 5781,
+            "caution_and_advice": 2566,
+            "not_humanitarian": 2997,
+            "displaced_people_and_evacuations": 1904,
+            "missing_or_found_people": 170
+          },
+          "internal_validation": {
+            "rescue_volunteering_or_donation_effort": 1787,
+            "injured_or_dead_people": 613,
+            "sympathy_and_support": 750,
+            "other_relevant_information": 1020,
+            "infrastructure_and_utility_damage": 686,
+            "requests_or_urgent_needs": 220,
+            "not_humanitarian": 529,
+            "caution_and_advice": 453,
+            "displaced_people_and_evacuations": 336,
+            "missing_or_found_people": 30
+          },
+          "heldout": {
+            "rescue_volunteering_or_donation_effort": 2978,
+            "infrastructure_and_utility_damage": 1143,
+            "sympathy_and_support": 1249,
+            "injured_or_dead_people": 1022,
+            "other_relevant_information": 1700,
+            "requests_or_urgent_needs": 367,
+            "caution_and_advice": 755,
+            "not_humanitarian": 881,
+            "displaced_people_and_evacuations": 560,
+            "missing_or_found_people": 50
+          }
+        },
+        "training_and_validation_seconds": 115.256075238,
+        "cuda_peak_allocated_bytes": 98910208,
+        "epoch_hardware": [
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          }
+        ]
+      },
+      {
+        "context": {
+          "model": "bilstm",
+          "fold": 4,
+          "kind": "experiments",
+          "plan_digest": "094f04899a37739ef08df5118833ec0f6a4db9a0b8943ce5d8d15d7930d1dc66",
+          "dataset_revision": "559c1937679b0a1d249f87b2a5b26ea665929509",
+          "settings": {
+            "epochs": 12,
+            "learning_rate": 0.001,
+            "patience": 2,
+            "gradient_accumulation_steps": 1,
+            "mixed_precision": false,
+            "class_weighting": true,
+            "warmup_ratio": 0.0,
+            "seed": 46,
+            "max_grad_norm": null
+          },
+          "model_config": {
+            "batch_size": 64,
+            "learning_rate": 0.001,
+            "epochs": 12,
+            "embedding_dim": 128,
+            "hidden_dim": 128,
+            "num_layers": 1,
+            "dropout": 0.3,
+            "class_weighting": true,
+            "smoke_test": {
+              "train_samples": 512,
+              "validation_samples": 256,
+              "epochs": 2
+            },
+            "max_length": 128
+          },
+          "device": "cuda",
+          "batch_size": 64,
+          "max_length": 128,
+          "keep_best_checkpoint": false
+        },
+        "status": "completed",
+        "epochs_completed": 10,
+        "best_epoch": 8,
+        "internal_validation_macro_f1": 0.6937797157450076,
+        "metrics": {
+          "accuracy": 0.705464736104624,
+          "macro_precision": 0.6869709723189673,
+          "macro_recall": 0.6796574674105615,
+          "macro_f1": 0.6824320192474003,
+          "weighted_f1": 0.7078753966478909
+        },
+        "per_class": {
+          "caution_and_advice": {
+            "precision": 0.6244604316546762,
+            "recall": 0.5748344370860927,
+            "f1": 0.5986206896551725,
+            "support": 755,
+            "roc_auc": 0.9337392924889346
+          },
+          "displaced_people_and_evacuations": {
+            "precision": 0.848987108655617,
+            "recall": 0.8232142857142857,
+            "f1": 0.8359020852221215,
+            "support": 560,
+            "roc_auc": 0.9779363514750403
+          },
+          "infrastructure_and_utility_damage": {
+            "precision": 0.7377593360995851,
+            "recall": 0.7777777777777778,
+            "f1": 0.7572402044293015,
+            "support": 1143,
+            "roc_auc": 0.9682345709714543
+          },
+          "injured_or_dead_people": {
+            "precision": 0.878095238095238,
+            "recall": 0.9021526418786693,
+            "f1": 0.88996138996139,
+            "support": 1022,
+            "roc_auc": 0.981986405452047
+          },
+          "missing_or_found_people": {
+            "precision": 0.7111111111111111,
+            "recall": 0.64,
+            "f1": 0.6736842105263158,
+            "support": 50,
+            "roc_auc": 0.9662336931018302
+          },
+          "not_humanitarian": {
+            "precision": 0.4590325765054294,
+            "recall": 0.5278093076049943,
+            "f1": 0.4910242872228089,
+            "support": 881,
+            "roc_auc": 0.8951531055544668
+          },
+          "other_relevant_information": {
+            "precision": 0.4820224719101124,
+            "recall": 0.5047058823529412,
+            "f1": 0.49310344827586206,
+            "support": 1700,
+            "roc_auc": 0.8406104451775157
+          },
+          "requests_or_urgent_needs": {
+            "precision": 0.5250737463126843,
+            "recall": 0.48501362397820164,
+            "f1": 0.5042492917847026,
+            "support": 367,
+            "roc_auc": 0.9164208868316304
+          },
+          "rescue_volunteering_or_donation_effort": {
+            "precision": 0.8556851311953353,
+            "recall": 0.7884486232370719,
+            "f1": 0.8206920657112897,
+            "support": 2978,
+            "roc_auc": 0.9539458205347476
+          },
+          "sympathy_and_support": {
+            "precision": 0.7474825716498839,
+            "recall": 0.7726180944755805,
+            "f1": 0.7598425196850394,
+            "support": 1249,
+            "roc_auc": 0.9492078434321061
+          }
+        },
+        "label_to_id": {
+          "caution_and_advice": 0,
+          "displaced_people_and_evacuations": 1,
+          "infrastructure_and_utility_damage": 2,
+          "injured_or_dead_people": 3,
+          "missing_or_found_people": 4,
+          "not_humanitarian": 5,
+          "other_relevant_information": 6,
+          "requests_or_urgent_needs": 7,
+          "rescue_volunteering_or_donation_effort": 8,
+          "sympathy_and_support": 9
+        },
+        "training_label_counts": {
+          "injured_or_dead_people": 3475,
+          "rescue_volunteering_or_donation_effort": 10125,
+          "sympathy_and_support": 4248,
+          "infrastructure_and_utility_damage": 3886,
+          "requests_or_urgent_needs": 1246,
+          "other_relevant_information": 5781,
+          "caution_and_advice": 2566,
+          "not_humanitarian": 2997,
+          "displaced_people_and_evacuations": 1904,
+          "missing_or_found_people": 170
+        },
+        "class_counts": {
+          "train": {
+            "injured_or_dead_people": 3475,
+            "rescue_volunteering_or_donation_effort": 10125,
+            "sympathy_and_support": 4248,
+            "infrastructure_and_utility_damage": 3886,
+            "requests_or_urgent_needs": 1246,
+            "other_relevant_information": 5781,
+            "caution_and_advice": 2566,
+            "not_humanitarian": 2997,
+            "displaced_people_and_evacuations": 1904,
+            "missing_or_found_people": 170
+          },
+          "internal_validation": {
+            "infrastructure_and_utility_damage": 686,
+            "requests_or_urgent_needs": 220,
+            "injured_or_dead_people": 613,
+            "sympathy_and_support": 750,
+            "rescue_volunteering_or_donation_effort": 1787,
+            "other_relevant_information": 1020,
+            "caution_and_advice": 453,
+            "displaced_people_and_evacuations": 336,
+            "not_humanitarian": 529,
+            "missing_or_found_people": 30
+          },
+          "heldout": {
+            "injured_or_dead_people": 1022,
+            "rescue_volunteering_or_donation_effort": 2978,
+            "infrastructure_and_utility_damage": 1143,
+            "sympathy_and_support": 1249,
+            "requests_or_urgent_needs": 367,
+            "other_relevant_information": 1700,
+            "caution_and_advice": 755,
+            "not_humanitarian": 881,
+            "displaced_people_and_evacuations": 560,
+            "missing_or_found_people": 50
+          }
+        },
+        "training_and_validation_seconds": 140.88548734200003,
+        "cuda_peak_allocated_bytes": 98471424,
+        "epoch_hardware": [
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          }
+        ]
+      },
+      {
+        "context": {
+          "model": "bilstm",
+          "fold": 5,
+          "kind": "experiments",
+          "plan_digest": "094f04899a37739ef08df5118833ec0f6a4db9a0b8943ce5d8d15d7930d1dc66",
+          "dataset_revision": "559c1937679b0a1d249f87b2a5b26ea665929509",
+          "settings": {
+            "epochs": 12,
+            "learning_rate": 0.001,
+            "patience": 2,
+            "gradient_accumulation_steps": 1,
+            "mixed_precision": false,
+            "class_weighting": true,
+            "warmup_ratio": 0.0,
+            "seed": 47,
+            "max_grad_norm": null
+          },
+          "model_config": {
+            "batch_size": 64,
+            "learning_rate": 0.001,
+            "epochs": 12,
+            "embedding_dim": 128,
+            "hidden_dim": 128,
+            "num_layers": 1,
+            "dropout": 0.3,
+            "class_weighting": true,
+            "smoke_test": {
+              "train_samples": 512,
+              "validation_samples": 256,
+              "epochs": 2
+            },
+            "max_length": 128
+          },
+          "device": "cuda",
+          "batch_size": 64,
+          "max_length": 128,
+          "keep_best_checkpoint": false
+        },
+        "status": "completed",
+        "epochs_completed": 8,
+        "best_epoch": 6,
+        "internal_validation_macro_f1": 0.6925278969673928,
+        "metrics": {
+          "accuracy": 0.7092013078000934,
+          "macro_precision": 0.6768167763783681,
+          "macro_recall": 0.7105046237766748,
+          "macro_f1": 0.6906429153962097,
+          "weighted_f1": 0.7092991674793285
+        },
+        "per_class": {
+          "caution_and_advice": {
+            "precision": 0.6331034482758621,
+            "recall": 0.6079470198675496,
+            "f1": 0.6202702702702703,
+            "support": 755,
+            "roc_auc": 0.9405690705181536
+          },
+          "displaced_people_and_evacuations": {
+            "precision": 0.7957860615883307,
+            "recall": 0.8767857142857143,
+            "f1": 0.8343245539507221,
+            "support": 560,
+            "roc_auc": 0.983864940505527
+          },
+          "infrastructure_and_utility_damage": {
+            "precision": 0.7559769167353668,
+            "recall": 0.8022747156605424,
+            "f1": 0.7784380305602716,
+            "support": 1143,
+            "roc_auc": 0.9689291217807143
+          },
+          "injured_or_dead_people": {
+            "precision": 0.8938388625592417,
+            "recall": 0.9227005870841487,
+            "f1": 0.9080404429465575,
+            "support": 1022,
+            "roc_auc": 0.9906344223428677
+          },
+          "missing_or_found_people": {
+            "precision": 0.6666666666666666,
+            "recall": 0.72,
+            "f1": 0.6923076923076923,
+            "support": 50,
+            "roc_auc": 0.9825640544345378
+          },
+          "not_humanitarian": {
+            "precision": 0.48442534908700324,
+            "recall": 0.5119182746878547,
+            "f1": 0.4977924944812362,
+            "support": 881,
+            "roc_auc": 0.9044207565063389
+          },
+          "other_relevant_information": {
+            "precision": 0.4891518737672584,
+            "recall": 0.4376470588235294,
+            "f1": 0.46196833281589567,
+            "support": 1700,
+            "roc_auc": 0.8423598654342359
+          },
+          "requests_or_urgent_needs": {
+            "precision": 0.42473118279569894,
+            "recall": 0.6457765667574932,
+            "f1": 0.5124324324324324,
+            "support": 367,
+            "roc_auc": 0.931342951561473
+          },
+          "rescue_volunteering_or_donation_effort": {
+            "precision": 0.8393311523082515,
+            "recall": 0.7753525856279382,
+            "f1": 0.8060743585267935,
+            "support": 2978,
+            "roc_auc": 0.95040160347618
+          },
+          "sympathy_and_support": {
+            "precision": 0.78515625,
+            "recall": 0.8046437149719776,
+            "f1": 0.7947805456702254,
+            "support": 1249,
+            "roc_auc": 0.9662664141465456
+          }
+        },
+        "label_to_id": {
+          "caution_and_advice": 0,
+          "displaced_people_and_evacuations": 1,
+          "infrastructure_and_utility_damage": 2,
+          "injured_or_dead_people": 3,
+          "missing_or_found_people": 4,
+          "not_humanitarian": 5,
+          "other_relevant_information": 6,
+          "requests_or_urgent_needs": 7,
+          "rescue_volunteering_or_donation_effort": 8,
+          "sympathy_and_support": 9
+        },
+        "training_label_counts": {
+          "rescue_volunteering_or_donation_effort": 10125,
+          "infrastructure_and_utility_damage": 3886,
+          "injured_or_dead_people": 3475,
+          "sympathy_and_support": 4248,
+          "requests_or_urgent_needs": 1246,
+          "other_relevant_information": 5781,
+          "caution_and_advice": 2566,
+          "not_humanitarian": 2997,
+          "displaced_people_and_evacuations": 1904,
+          "missing_or_found_people": 170
+        },
+        "class_counts": {
+          "train": {
+            "rescue_volunteering_or_donation_effort": 10125,
+            "infrastructure_and_utility_damage": 3886,
+            "injured_or_dead_people": 3475,
+            "sympathy_and_support": 4248,
+            "requests_or_urgent_needs": 1246,
+            "other_relevant_information": 5781,
+            "caution_and_advice": 2566,
+            "not_humanitarian": 2997,
+            "displaced_people_and_evacuations": 1904,
+            "missing_or_found_people": 170
+          },
+          "internal_validation": {
+            "sympathy_and_support": 750,
+            "rescue_volunteering_or_donation_effort": 1787,
+            "infrastructure_and_utility_damage": 686,
+            "requests_or_urgent_needs": 220,
+            "injured_or_dead_people": 613,
+            "not_humanitarian": 529,
+            "caution_and_advice": 453,
+            "other_relevant_information": 1020,
+            "displaced_people_and_evacuations": 336,
+            "missing_or_found_people": 30
+          },
+          "heldout": {
+            "injured_or_dead_people": 1022,
+            "rescue_volunteering_or_donation_effort": 2978,
+            "requests_or_urgent_needs": 367,
+            "infrastructure_and_utility_damage": 1143,
+            "sympathy_and_support": 1249,
+            "other_relevant_information": 1700,
+            "caution_and_advice": 755,
+            "not_humanitarian": 881,
+            "displaced_people_and_evacuations": 560,
+            "missing_or_found_people": 50
+          }
+        },
+        "training_and_validation_seconds": 113.11162660800005,
+        "cuda_peak_allocated_bytes": 98457088,
+        "epoch_hardware": [
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          }
+        ]
+      }
+    ],
+    "bert_full": [
+      {
+        "context": {
+          "model": "bert_full",
+          "fold": 1,
+          "kind": "experiments",
+          "plan_digest": "094f04899a37739ef08df5118833ec0f6a4db9a0b8943ce5d8d15d7930d1dc66",
+          "dataset_revision": "559c1937679b0a1d249f87b2a5b26ea665929509",
+          "settings": {
+            "epochs": 5,
+            "learning_rate": 2e-05,
+            "patience": 2,
+            "gradient_accumulation_steps": 1,
+            "mixed_precision": true,
+            "class_weighting": true,
+            "warmup_ratio": 0.1,
+            "seed": 43,
+            "max_grad_norm": 1.0
+          },
+          "model_config": {
+            "pretrained_model": "bert-base-uncased",
+            "pretrained_revision": "86b5e0934494bd15c9632b12f734a8a67f723594",
+            "max_length": 128,
+            "batch_size": 16,
+            "learning_rate": 2e-05,
+            "epochs": 5,
+            "warmup_ratio": 0.1,
+            "max_grad_norm": 1.0,
+            "class_weighting": true,
+            "smoke_test": {
+              "train_per_label": 1,
+              "validation_per_label": 1,
+              "batch_size": 2,
+              "max_length": 32,
+              "gradient_accumulation_steps": 2,
+              "epochs": 1
+            }
+          },
+          "device": "cuda",
+          "batch_size": 16,
+          "max_length": 128,
+          "keep_best_checkpoint": false,
+          "pretrained_model": "bert-base-uncased",
+          "pretrained_revision": "86b5e0934494bd15c9632b12f734a8a67f723594"
+        },
+        "status": "completed",
+        "epochs_completed": 5,
+        "best_epoch": 5,
+        "internal_validation_macro_f1": 0.7473481788585795,
+        "metrics": {
+          "accuracy": 0.7683541939099571,
+          "macro_precision": 0.7540849440823164,
+          "macro_recall": 0.759674495013041,
+          "macro_f1": 0.7563429745753274,
+          "weighted_f1": 0.7665652903410938
+        },
+        "per_class": {
+          "caution_and_advice": {
+            "precision": 0.6996047430830039,
+            "recall": 0.7042440318302388,
+            "f1": 0.7019167217448777,
+            "support": 754,
+            "roc_auc": 0.9656855559204073
+          },
+          "displaced_people_and_evacuations": {
+            "precision": 0.8900523560209425,
+            "recall": 0.9107142857142857,
+            "f1": 0.9002647837599294,
+            "support": 560,
+            "roc_auc": 0.9951073258990173
+          },
+          "infrastructure_and_utility_damage": {
+            "precision": 0.8006814310051107,
+            "recall": 0.8223972003499562,
+            "f1": 0.8113940440224429,
+            "support": 1143,
+            "roc_auc": 0.9781258585487648
+          },
+          "injured_or_dead_people": {
+            "precision": 0.9215311004784689,
+            "recall": 0.9422700587084148,
+            "f1": 0.9317851959361393,
+            "support": 1022,
+            "roc_auc": 0.9967461509735024
+          },
+          "missing_or_found_people": {
+            "precision": 0.8333333333333334,
+            "recall": 0.8,
+            "f1": 0.8163265306122449,
+            "support": 50,
+            "roc_auc": 0.9886092342342342
+          },
+          "not_humanitarian": {
+            "precision": 0.614921780986763,
+            "recall": 0.5793650793650794,
+            "f1": 0.5966141272621133,
+            "support": 882,
+            "roc_auc": 0.941834911217473
+          },
+          "other_relevant_information": {
+            "precision": 0.5727969348659003,
+            "recall": 0.527336860670194,
+            "f1": 0.549127640036731,
+            "support": 1701,
+            "roc_auc": 0.8714843572762012
+          },
+          "requests_or_urgent_needs": {
+            "precision": 0.5330188679245284,
+            "recall": 0.6174863387978142,
+            "f1": 0.5721518987341773,
+            "support": 366,
+            "roc_auc": 0.95441386308146
+          },
+          "rescue_volunteering_or_donation_effort": {
+            "precision": 0.8479551451187335,
+            "recall": 0.8633310946944258,
+            "f1": 0.8555740432612313,
+            "support": 2978,
+            "roc_auc": 0.9722874144693938
+          },
+          "sympathy_and_support": {
+            "precision": 0.8269537480063796,
+            "recall": 0.8296,
+            "f1": 0.8282747603833865,
+            "support": 1250,
+            "roc_auc": 0.9742840101522843
+          }
+        },
+        "label_to_id": {
+          "caution_and_advice": 0,
+          "displaced_people_and_evacuations": 1,
+          "infrastructure_and_utility_damage": 2,
+          "injured_or_dead_people": 3,
+          "missing_or_found_people": 4,
+          "not_humanitarian": 5,
+          "other_relevant_information": 6,
+          "requests_or_urgent_needs": 7,
+          "rescue_volunteering_or_donation_effort": 8,
+          "sympathy_and_support": 9
+        },
+        "training_label_counts": {
+          "injured_or_dead_people": 3475,
+          "infrastructure_and_utility_damage": 3886,
+          "rescue_volunteering_or_donation_effort": 10125,
+          "sympathy_and_support": 4247,
+          "requests_or_urgent_needs": 1247,
+          "other_relevant_information": 5780,
+          "caution_and_advice": 2567,
+          "not_humanitarian": 2996,
+          "displaced_people_and_evacuations": 1904,
+          "missing_or_found_people": 170
+        },
+        "class_counts": {
+          "train": {
+            "injured_or_dead_people": 3475,
+            "infrastructure_and_utility_damage": 3886,
+            "rescue_volunteering_or_donation_effort": 10125,
+            "sympathy_and_support": 4247,
+            "requests_or_urgent_needs": 1247,
+            "other_relevant_information": 5780,
+            "caution_and_advice": 2567,
+            "not_humanitarian": 2996,
+            "displaced_people_and_evacuations": 1904,
+            "missing_or_found_people": 170
+          },
+          "internal_validation": {
+            "injured_or_dead_people": 613,
+            "rescue_volunteering_or_donation_effort": 1787,
+            "sympathy_and_support": 750,
+            "other_relevant_information": 1020,
+            "infrastructure_and_utility_damage": 686,
+            "requests_or_urgent_needs": 220,
+            "caution_and_advice": 453,
+            "not_humanitarian": 529,
+            "displaced_people_and_evacuations": 336,
+            "missing_or_found_people": 30
+          },
+          "heldout": {
+            "rescue_volunteering_or_donation_effort": 2978,
+            "sympathy_and_support": 1250,
+            "infrastructure_and_utility_damage": 1143,
+            "requests_or_urgent_needs": 366,
+            "injured_or_dead_people": 1022,
+            "other_relevant_information": 1701,
+            "caution_and_advice": 754,
+            "not_humanitarian": 882,
+            "displaced_people_and_evacuations": 560,
+            "missing_or_found_people": 50
+          }
+        },
+        "training_and_validation_seconds": 1812.9045889850004,
+        "cuda_peak_allocated_bytes": 2415503360,
+        "epoch_hardware": [
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          }
+        ]
+      },
+      {
+        "context": {
+          "model": "bert_full",
+          "fold": 2,
+          "kind": "experiments",
+          "plan_digest": "094f04899a37739ef08df5118833ec0f6a4db9a0b8943ce5d8d15d7930d1dc66",
+          "dataset_revision": "559c1937679b0a1d249f87b2a5b26ea665929509",
+          "settings": {
+            "epochs": 5,
+            "learning_rate": 2e-05,
+            "patience": 2,
+            "gradient_accumulation_steps": 1,
+            "mixed_precision": true,
+            "class_weighting": true,
+            "warmup_ratio": 0.1,
+            "seed": 44,
+            "max_grad_norm": 1.0
+          },
+          "model_config": {
+            "pretrained_model": "bert-base-uncased",
+            "pretrained_revision": "86b5e0934494bd15c9632b12f734a8a67f723594",
+            "max_length": 128,
+            "batch_size": 16,
+            "learning_rate": 2e-05,
+            "epochs": 5,
+            "warmup_ratio": 0.1,
+            "max_grad_norm": 1.0,
+            "class_weighting": true,
+            "smoke_test": {
+              "train_per_label": 1,
+              "validation_per_label": 1,
+              "batch_size": 2,
+              "max_length": 32,
+              "gradient_accumulation_steps": 2,
+              "epochs": 1
+            }
+          },
+          "device": "cuda",
+          "batch_size": 16,
+          "max_length": 128,
+          "keep_best_checkpoint": false,
+          "pretrained_model": "bert-base-uncased",
+          "pretrained_revision": "86b5e0934494bd15c9632b12f734a8a67f723594"
+        },
+        "status": "completed",
+        "epochs_completed": 5,
+        "best_epoch": 4,
+        "internal_validation_macro_f1": 0.755184824799359,
+        "metrics": {
+          "accuracy": 0.7652718101998879,
+          "macro_precision": 0.7383335482195139,
+          "macro_recall": 0.7793626409533997,
+          "macro_f1": 0.754275147769404,
+          "weighted_f1": 0.7643947533336638
+        },
+        "per_class": {
+          "caution_and_advice": {
+            "precision": 0.6994884910485933,
+            "recall": 0.7245033112582782,
+            "f1": 0.7117761873780091,
+            "support": 755,
+            "roc_auc": 0.9643295858315015
+          },
+          "displaced_people_and_evacuations": {
+            "precision": 0.8840070298769771,
+            "recall": 0.8982142857142857,
+            "f1": 0.8910540301151462,
+            "support": 560,
+            "roc_auc": 0.992926047562727
+          },
+          "infrastructure_and_utility_damage": {
+            "precision": 0.8042016806722689,
+            "recall": 0.8372703412073491,
+            "f1": 0.8204029147021002,
+            "support": 1143,
+            "roc_auc": 0.9756831543709448
+          },
+          "injured_or_dead_people": {
+            "precision": 0.9009259259259259,
+            "recall": 0.952054794520548,
+            "f1": 0.9257849666983825,
+            "support": 1022,
+            "roc_auc": 0.9948357328367005
+          },
+          "missing_or_found_people": {
+            "precision": 0.7368421052631579,
+            "recall": 0.84,
+            "f1": 0.7850467289719626,
+            "support": 50,
+            "roc_auc": 0.9956381381381382
+          },
+          "not_humanitarian": {
+            "precision": 0.6037539103232534,
+            "recall": 0.6564625850340136,
+            "f1": 0.6290059750135796,
+            "support": 882,
+            "roc_auc": 0.9451000880808349
+          },
+          "other_relevant_information": {
+            "precision": 0.6055112400290066,
+            "recall": 0.49117647058823527,
+            "f1": 0.5423838908736602,
+            "support": 1700,
+            "roc_auc": 0.8719411242178416
+          },
+          "requests_or_urgent_needs": {
+            "precision": 0.46114864864864863,
+            "recall": 0.7459016393442623,
+            "f1": 0.569937369519833,
+            "support": 366,
+            "roc_auc": 0.9617314582870914
+          },
+          "rescue_volunteering_or_donation_effort": {
+            "precision": 0.8601472134595163,
+            "recall": 0.8240429818670248,
+            "f1": 0.841708111816155,
+            "support": 2978,
+            "roc_auc": 0.9700806474880665
+          },
+          "sympathy_and_support": {
+            "precision": 0.8273092369477911,
+            "recall": 0.824,
+            "f1": 0.8256513026052105,
+            "support": 1250,
+            "roc_auc": 0.9761462774957699
+          }
+        },
+        "label_to_id": {
+          "caution_and_advice": 0,
+          "displaced_people_and_evacuations": 1,
+          "infrastructure_and_utility_damage": 2,
+          "injured_or_dead_people": 3,
+          "missing_or_found_people": 4,
+          "not_humanitarian": 5,
+          "other_relevant_information": 6,
+          "requests_or_urgent_needs": 7,
+          "rescue_volunteering_or_donation_effort": 8,
+          "sympathy_and_support": 9
+        },
+        "training_label_counts": {
+          "rescue_volunteering_or_donation_effort": 10125,
+          "sympathy_and_support": 4247,
+          "injured_or_dead_people": 3475,
+          "infrastructure_and_utility_damage": 3886,
+          "requests_or_urgent_needs": 1247,
+          "other_relevant_information": 5781,
+          "caution_and_advice": 2566,
+          "not_humanitarian": 2996,
+          "displaced_people_and_evacuations": 1904,
+          "missing_or_found_people": 170
+        },
+        "class_counts": {
+          "train": {
+            "rescue_volunteering_or_donation_effort": 10125,
+            "sympathy_and_support": 4247,
+            "injured_or_dead_people": 3475,
+            "infrastructure_and_utility_damage": 3886,
+            "requests_or_urgent_needs": 1247,
+            "other_relevant_information": 5781,
+            "caution_and_advice": 2566,
+            "not_humanitarian": 2996,
+            "displaced_people_and_evacuations": 1904,
+            "missing_or_found_people": 170
+          },
+          "internal_validation": {
+            "injured_or_dead_people": 613,
+            "rescue_volunteering_or_donation_effort": 1787,
+            "other_relevant_information": 1020,
+            "infrastructure_and_utility_damage": 686,
+            "sympathy_and_support": 750,
+            "requests_or_urgent_needs": 220,
+            "not_humanitarian": 529,
+            "caution_and_advice": 453,
+            "displaced_people_and_evacuations": 336,
+            "missing_or_found_people": 30
+          },
+          "heldout": {
+            "infrastructure_and_utility_damage": 1143,
+            "rescue_volunteering_or_donation_effort": 2978,
+            "sympathy_and_support": 1250,
+            "requests_or_urgent_needs": 366,
+            "injured_or_dead_people": 1022,
+            "other_relevant_information": 1700,
+            "not_humanitarian": 882,
+            "caution_and_advice": 755,
+            "displaced_people_and_evacuations": 560,
+            "missing_or_found_people": 50
+          }
+        },
+        "training_and_validation_seconds": 1922.6191745439992,
+        "cuda_peak_allocated_bytes": 2415503360,
+        "epoch_hardware": [
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          }
+        ]
+      },
+      {
+        "context": {
+          "model": "bert_full",
+          "fold": 3,
+          "kind": "experiments",
+          "plan_digest": "094f04899a37739ef08df5118833ec0f6a4db9a0b8943ce5d8d15d7930d1dc66",
+          "dataset_revision": "559c1937679b0a1d249f87b2a5b26ea665929509",
+          "settings": {
+            "epochs": 5,
+            "learning_rate": 2e-05,
+            "patience": 2,
+            "gradient_accumulation_steps": 1,
+            "mixed_precision": true,
+            "class_weighting": true,
+            "warmup_ratio": 0.1,
+            "seed": 45,
+            "max_grad_norm": 1.0
+          },
+          "model_config": {
+            "pretrained_model": "bert-base-uncased",
+            "pretrained_revision": "86b5e0934494bd15c9632b12f734a8a67f723594",
+            "max_length": 128,
+            "batch_size": 16,
+            "learning_rate": 2e-05,
+            "epochs": 5,
+            "warmup_ratio": 0.1,
+            "max_grad_norm": 1.0,
+            "class_weighting": true,
+            "smoke_test": {
+              "train_per_label": 1,
+              "validation_per_label": 1,
+              "batch_size": 2,
+              "max_length": 32,
+              "gradient_accumulation_steps": 2,
+              "epochs": 1
+            }
+          },
+          "device": "cuda",
+          "batch_size": 16,
+          "max_length": 128,
+          "keep_best_checkpoint": false,
+          "pretrained_model": "bert-base-uncased",
+          "pretrained_revision": "86b5e0934494bd15c9632b12f734a8a67f723594"
+        },
+        "status": "completed",
+        "epochs_completed": 5,
+        "best_epoch": 5,
+        "internal_validation_macro_f1": 0.7531036685981058,
+        "metrics": {
+          "accuracy": 0.769640354974311,
+          "macro_precision": 0.7386355866275807,
+          "macro_recall": 0.7636684870800713,
+          "macro_f1": 0.7493766580141572,
+          "weighted_f1": 0.7670483698062421
+        },
+        "per_class": {
+          "caution_and_advice": {
+            "precision": 0.6674698795180722,
+            "recall": 0.7337748344370861,
+            "f1": 0.6990536277602524,
+            "support": 755,
+            "roc_auc": 0.9627791939831607
+          },
+          "displaced_people_and_evacuations": {
+            "precision": 0.8473154362416108,
+            "recall": 0.9017857142857143,
+            "f1": 0.8737024221453287,
+            "support": 560,
+            "roc_auc": 0.9940968457368162
+          },
+          "infrastructure_and_utility_damage": {
+            "precision": 0.8011894647408666,
+            "recall": 0.8250218722659668,
+            "f1": 0.8129310344827586,
+            "support": 1143,
+            "roc_auc": 0.9775527693006163
+          },
+          "injured_or_dead_people": {
+            "precision": 0.9199237368922784,
+            "recall": 0.9442270058708415,
+            "f1": 0.9319169483341381,
+            "support": 1022,
+            "roc_auc": 0.9947449612602068
+          },
+          "missing_or_found_people": {
+            "precision": 0.7017543859649122,
+            "recall": 0.8,
+            "f1": 0.7476635514018691,
+            "support": 50,
+            "roc_auc": 0.9907386203660253
+          },
+          "not_humanitarian": {
+            "precision": 0.6343381389252949,
+            "recall": 0.5493757094211124,
+            "f1": 0.5888077858880778,
+            "support": 881,
+            "roc_auc": 0.9396234106194101
+          },
+          "other_relevant_information": {
+            "precision": 0.582562747688243,
+            "recall": 0.5188235294117647,
+            "f1": 0.5488487865588052,
+            "support": 1700,
+            "roc_auc": 0.8775605056014633
+          },
+          "requests_or_urgent_needs": {
+            "precision": 0.539647577092511,
+            "recall": 0.667574931880109,
+            "f1": 0.5968331303288672,
+            "support": 367,
+            "roc_auc": 0.9566945155646505
+          },
+          "rescue_volunteering_or_donation_effort": {
+            "precision": 0.8529993408042189,
+            "recall": 0.8690396239086635,
+            "f1": 0.8609447771124418,
+            "support": 2978,
+            "roc_auc": 0.9723913852353956
+          },
+          "sympathy_and_support": {
+            "precision": 0.8391551584077985,
+            "recall": 0.8270616493194556,
+            "f1": 0.8330645161290322,
+            "support": 1249,
+            "roc_auc": 0.9779042354018578
+          }
+        },
+        "label_to_id": {
+          "caution_and_advice": 0,
+          "displaced_people_and_evacuations": 1,
+          "infrastructure_and_utility_damage": 2,
+          "injured_or_dead_people": 3,
+          "missing_or_found_people": 4,
+          "not_humanitarian": 5,
+          "other_relevant_information": 6,
+          "requests_or_urgent_needs": 7,
+          "rescue_volunteering_or_donation_effort": 8,
+          "sympathy_and_support": 9
+        },
+        "training_label_counts": {
+          "injured_or_dead_people": 3475,
+          "sympathy_and_support": 4248,
+          "infrastructure_and_utility_damage": 3886,
+          "rescue_volunteering_or_donation_effort": 10125,
+          "requests_or_urgent_needs": 1246,
+          "other_relevant_information": 5781,
+          "caution_and_advice": 2566,
+          "not_humanitarian": 2997,
+          "displaced_people_and_evacuations": 1904,
+          "missing_or_found_people": 170
+        },
+        "class_counts": {
+          "train": {
+            "injured_or_dead_people": 3475,
+            "sympathy_and_support": 4248,
+            "infrastructure_and_utility_damage": 3886,
+            "rescue_volunteering_or_donation_effort": 10125,
+            "requests_or_urgent_needs": 1246,
+            "other_relevant_information": 5781,
+            "caution_and_advice": 2566,
+            "not_humanitarian": 2997,
+            "displaced_people_and_evacuations": 1904,
+            "missing_or_found_people": 170
+          },
+          "internal_validation": {
+            "rescue_volunteering_or_donation_effort": 1787,
+            "injured_or_dead_people": 613,
+            "sympathy_and_support": 750,
+            "other_relevant_information": 1020,
+            "infrastructure_and_utility_damage": 686,
+            "requests_or_urgent_needs": 220,
+            "not_humanitarian": 529,
+            "caution_and_advice": 453,
+            "displaced_people_and_evacuations": 336,
+            "missing_or_found_people": 30
+          },
+          "heldout": {
+            "rescue_volunteering_or_donation_effort": 2978,
+            "infrastructure_and_utility_damage": 1143,
+            "sympathy_and_support": 1249,
+            "injured_or_dead_people": 1022,
+            "other_relevant_information": 1700,
+            "requests_or_urgent_needs": 367,
+            "caution_and_advice": 755,
+            "not_humanitarian": 881,
+            "displaced_people_and_evacuations": 560,
+            "missing_or_found_people": 50
+          }
+        },
+        "training_and_validation_seconds": 4451.008028614001,
+        "cuda_peak_allocated_bytes": 2415503360,
+        "epoch_hardware": [
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          }
+        ]
+      },
+      {
+        "context": {
+          "model": "bert_full",
+          "fold": 4,
+          "kind": "experiments",
+          "plan_digest": "094f04899a37739ef08df5118833ec0f6a4db9a0b8943ce5d8d15d7930d1dc66",
+          "dataset_revision": "559c1937679b0a1d249f87b2a5b26ea665929509",
+          "settings": {
+            "epochs": 5,
+            "learning_rate": 2e-05,
+            "patience": 2,
+            "gradient_accumulation_steps": 1,
+            "mixed_precision": true,
+            "class_weighting": true,
+            "warmup_ratio": 0.1,
+            "seed": 46,
+            "max_grad_norm": 1.0
+          },
+          "model_config": {
+            "pretrained_model": "bert-base-uncased",
+            "pretrained_revision": "86b5e0934494bd15c9632b12f734a8a67f723594",
+            "max_length": 128,
+            "batch_size": 16,
+            "learning_rate": 2e-05,
+            "epochs": 5,
+            "warmup_ratio": 0.1,
+            "max_grad_norm": 1.0,
+            "class_weighting": true,
+            "smoke_test": {
+              "train_per_label": 1,
+              "validation_per_label": 1,
+              "batch_size": 2,
+              "max_length": 32,
+              "gradient_accumulation_steps": 2,
+              "epochs": 1
+            }
+          },
+          "device": "cuda",
+          "batch_size": 16,
+          "max_length": 128,
+          "keep_best_checkpoint": false,
+          "pretrained_model": "bert-base-uncased",
+          "pretrained_revision": "86b5e0934494bd15c9632b12f734a8a67f723594"
+        },
+        "status": "completed",
+        "epochs_completed": 5,
+        "best_epoch": 3,
+        "internal_validation_macro_f1": 0.74934144958971,
+        "metrics": {
+          "accuracy": 0.7619803829985988,
+          "macro_precision": 0.7379544966217102,
+          "macro_recall": 0.7509314411055732,
+          "macro_f1": 0.7405978426164694,
+          "weighted_f1": 0.7615314948566974
+        },
+        "per_class": {
+          "caution_and_advice": {
+            "precision": 0.6763636363636364,
+            "recall": 0.7390728476821192,
+            "f1": 0.7063291139240506,
+            "support": 755,
+            "roc_auc": 0.9649890512163466
+          },
+          "displaced_people_and_evacuations": {
+            "precision": 0.839546191247974,
+            "recall": 0.925,
+            "f1": 0.8802039082412915,
+            "support": 560,
+            "roc_auc": 0.9917140744913048
+          },
+          "infrastructure_and_utility_damage": {
+            "precision": 0.7641653905053599,
+            "recall": 0.8731408573928259,
+            "f1": 0.8150265414454879,
+            "support": 1143,
+            "roc_auc": 0.9831643024856154
+          },
+          "injured_or_dead_people": {
+            "precision": 0.9010175763182239,
+            "recall": 0.9530332681017613,
+            "f1": 0.9262957679505468,
+            "support": 1022,
+            "roc_auc": 0.9957476870008223
+          },
+          "missing_or_found_people": {
+            "precision": 0.7674418604651163,
+            "recall": 0.66,
+            "f1": 0.7096774193548387,
+            "support": 50,
+            "roc_auc": 0.9758085405912718
+          },
+          "not_humanitarian": {
+            "precision": 0.661144578313253,
+            "recall": 0.4982973893303065,
+            "f1": 0.568284789644013,
+            "support": 881,
+            "roc_auc": 0.9425462487105635
+          },
+          "other_relevant_information": {
+            "precision": 0.5493039443155452,
+            "recall": 0.5570588235294117,
+            "f1": 0.5531542056074766,
+            "support": 1700,
+            "roc_auc": 0.873947610804455
+          },
+          "requests_or_urgent_needs": {
+            "precision": 0.4939759036144578,
+            "recall": 0.670299727520436,
+            "f1": 0.5687861271676301,
+            "support": 367,
+            "roc_auc": 0.9509136157020764
+          },
+          "rescue_volunteering_or_donation_effort": {
+            "precision": 0.8876651982378855,
+            "recall": 0.8119543317662861,
+            "f1": 0.848123465450719,
+            "support": 2978,
+            "roc_auc": 0.9722883041271643
+          },
+          "sympathy_and_support": {
+            "precision": 0.83892068683565,
+            "recall": 0.8214571657325861,
+            "f1": 0.8300970873786407,
+            "support": 1249,
+            "roc_auc": 0.975807295582659
+          }
+        },
+        "label_to_id": {
+          "caution_and_advice": 0,
+          "displaced_people_and_evacuations": 1,
+          "infrastructure_and_utility_damage": 2,
+          "injured_or_dead_people": 3,
+          "missing_or_found_people": 4,
+          "not_humanitarian": 5,
+          "other_relevant_information": 6,
+          "requests_or_urgent_needs": 7,
+          "rescue_volunteering_or_donation_effort": 8,
+          "sympathy_and_support": 9
+        },
+        "training_label_counts": {
+          "injured_or_dead_people": 3475,
+          "rescue_volunteering_or_donation_effort": 10125,
+          "sympathy_and_support": 4248,
+          "infrastructure_and_utility_damage": 3886,
+          "requests_or_urgent_needs": 1246,
+          "other_relevant_information": 5781,
+          "caution_and_advice": 2566,
+          "not_humanitarian": 2997,
+          "displaced_people_and_evacuations": 1904,
+          "missing_or_found_people": 170
+        },
+        "class_counts": {
+          "train": {
+            "injured_or_dead_people": 3475,
+            "rescue_volunteering_or_donation_effort": 10125,
+            "sympathy_and_support": 4248,
+            "infrastructure_and_utility_damage": 3886,
+            "requests_or_urgent_needs": 1246,
+            "other_relevant_information": 5781,
+            "caution_and_advice": 2566,
+            "not_humanitarian": 2997,
+            "displaced_people_and_evacuations": 1904,
+            "missing_or_found_people": 170
+          },
+          "internal_validation": {
+            "infrastructure_and_utility_damage": 686,
+            "requests_or_urgent_needs": 220,
+            "injured_or_dead_people": 613,
+            "sympathy_and_support": 750,
+            "rescue_volunteering_or_donation_effort": 1787,
+            "other_relevant_information": 1020,
+            "caution_and_advice": 453,
+            "displaced_people_and_evacuations": 336,
+            "not_humanitarian": 529,
+            "missing_or_found_people": 30
+          },
+          "heldout": {
+            "injured_or_dead_people": 1022,
+            "rescue_volunteering_or_donation_effort": 2978,
+            "infrastructure_and_utility_damage": 1143,
+            "sympathy_and_support": 1249,
+            "requests_or_urgent_needs": 367,
+            "other_relevant_information": 1700,
+            "caution_and_advice": 755,
+            "not_humanitarian": 881,
+            "displaced_people_and_evacuations": 560,
+            "missing_or_found_people": 50
+          }
+        },
+        "training_and_validation_seconds": 2074.799126594002,
+        "cuda_peak_allocated_bytes": 2415503360,
+        "epoch_hardware": [
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          }
+        ]
+      },
+      {
+        "context": {
+          "model": "bert_full",
+          "fold": 5,
+          "kind": "experiments",
+          "plan_digest": "094f04899a37739ef08df5118833ec0f6a4db9a0b8943ce5d8d15d7930d1dc66",
+          "dataset_revision": "559c1937679b0a1d249f87b2a5b26ea665929509",
+          "settings": {
+            "epochs": 5,
+            "learning_rate": 2e-05,
+            "patience": 2,
+            "gradient_accumulation_steps": 1,
+            "mixed_precision": true,
+            "class_weighting": true,
+            "warmup_ratio": 0.1,
+            "seed": 47,
+            "max_grad_norm": 1.0
+          },
+          "model_config": {
+            "pretrained_model": "bert-base-uncased",
+            "pretrained_revision": "86b5e0934494bd15c9632b12f734a8a67f723594",
+            "max_length": 128,
+            "batch_size": 16,
+            "learning_rate": 2e-05,
+            "epochs": 5,
+            "warmup_ratio": 0.1,
+            "max_grad_norm": 1.0,
+            "class_weighting": true,
+            "smoke_test": {
+              "train_per_label": 1,
+              "validation_per_label": 1,
+              "batch_size": 2,
+              "max_length": 32,
+              "gradient_accumulation_steps": 2,
+              "epochs": 1
+            }
+          },
+          "device": "cuda",
+          "batch_size": 16,
+          "max_length": 128,
+          "keep_best_checkpoint": false,
+          "pretrained_model": "bert-base-uncased",
+          "pretrained_revision": "86b5e0934494bd15c9632b12f734a8a67f723594"
+        },
+        "status": "completed",
+        "epochs_completed": 5,
+        "best_epoch": 3,
+        "internal_validation_macro_f1": 0.7415277679727195,
+        "metrics": {
+          "accuracy": 0.7673049976646427,
+          "macro_precision": 0.7329112491271208,
+          "macro_recall": 0.7771716861682234,
+          "macro_f1": 0.7510694318898665,
+          "weighted_f1": 0.7633005464437412
+        },
+        "per_class": {
+          "caution_and_advice": {
+            "precision": 0.7126436781609196,
+            "recall": 0.7390728476821192,
+            "f1": 0.7256176853055917,
+            "support": 755,
+            "roc_auc": 0.9704722286931344
+          },
+          "displaced_people_and_evacuations": {
+            "precision": 0.8076923076923077,
+            "recall": 0.9375,
+            "f1": 0.8677685950413223,
+            "support": 560,
+            "roc_auc": 0.9927853270435824
+          },
+          "infrastructure_and_utility_damage": {
+            "precision": 0.7718600953895072,
+            "recall": 0.8495188101487314,
+            "f1": 0.8088296543107039,
+            "support": 1143,
+            "roc_auc": 0.9792899240449994
+          },
+          "injured_or_dead_people": {
+            "precision": 0.8943533697632058,
+            "recall": 0.9608610567514677,
+            "f1": 0.9264150943396227,
+            "support": 1022,
+            "roc_auc": 0.997667801196157
+          },
+          "missing_or_found_people": {
+            "precision": 0.7454545454545455,
+            "recall": 0.82,
+            "f1": 0.780952380952381,
+            "support": 50,
+            "roc_auc": 0.9831271703425623
+          },
+          "not_humanitarian": {
+            "precision": 0.5882978723404255,
+            "recall": 0.6276958002270148,
+            "f1": 0.6073585941790225,
+            "support": 881,
+            "roc_auc": 0.9449997596749324
+          },
+          "other_relevant_information": {
+            "precision": 0.5957613814756672,
+            "recall": 0.4464705882352941,
+            "f1": 0.5104236718224613,
+            "support": 1700,
+            "roc_auc": 0.8774075840219487
+          },
+          "requests_or_urgent_needs": {
+            "precision": 0.4894837476099426,
+            "recall": 0.6975476839237057,
+            "f1": 0.5752808988764045,
+            "support": 367,
+            "roc_auc": 0.9596288500455713
+          },
+          "rescue_volunteering_or_donation_effort": {
+            "precision": 0.8710013908205841,
+            "recall": 0.8411685695097381,
+            "f1": 0.8558250768705159,
+            "support": 2978,
+            "roc_auc": 0.9739573532769494
+          },
+          "sympathy_and_support": {
+            "precision": 0.8525641025641025,
+            "recall": 0.8518815052041633,
+            "f1": 0.8522226672006408,
+            "support": 1249,
+            "roc_auc": 0.9761793360238106
+          }
+        },
+        "label_to_id": {
+          "caution_and_advice": 0,
+          "displaced_people_and_evacuations": 1,
+          "infrastructure_and_utility_damage": 2,
+          "injured_or_dead_people": 3,
+          "missing_or_found_people": 4,
+          "not_humanitarian": 5,
+          "other_relevant_information": 6,
+          "requests_or_urgent_needs": 7,
+          "rescue_volunteering_or_donation_effort": 8,
+          "sympathy_and_support": 9
+        },
+        "training_label_counts": {
+          "rescue_volunteering_or_donation_effort": 10125,
+          "infrastructure_and_utility_damage": 3886,
+          "injured_or_dead_people": 3475,
+          "sympathy_and_support": 4248,
+          "requests_or_urgent_needs": 1246,
+          "other_relevant_information": 5781,
+          "caution_and_advice": 2566,
+          "not_humanitarian": 2997,
+          "displaced_people_and_evacuations": 1904,
+          "missing_or_found_people": 170
+        },
+        "class_counts": {
+          "train": {
+            "rescue_volunteering_or_donation_effort": 10125,
+            "infrastructure_and_utility_damage": 3886,
+            "injured_or_dead_people": 3475,
+            "sympathy_and_support": 4248,
+            "requests_or_urgent_needs": 1246,
+            "other_relevant_information": 5781,
+            "caution_and_advice": 2566,
+            "not_humanitarian": 2997,
+            "displaced_people_and_evacuations": 1904,
+            "missing_or_found_people": 170
+          },
+          "internal_validation": {
+            "sympathy_and_support": 750,
+            "rescue_volunteering_or_donation_effort": 1787,
+            "infrastructure_and_utility_damage": 686,
+            "requests_or_urgent_needs": 220,
+            "injured_or_dead_people": 613,
+            "not_humanitarian": 529,
+            "caution_and_advice": 453,
+            "other_relevant_information": 1020,
+            "displaced_people_and_evacuations": 336,
+            "missing_or_found_people": 30
+          },
+          "heldout": {
+            "injured_or_dead_people": 1022,
+            "rescue_volunteering_or_donation_effort": 2978,
+            "requests_or_urgent_needs": 367,
+            "infrastructure_and_utility_damage": 1143,
+            "sympathy_and_support": 1249,
+            "other_relevant_information": 1700,
+            "caution_and_advice": 755,
+            "not_humanitarian": 881,
+            "displaced_people_and_evacuations": 560,
+            "missing_or_found_people": 50
+          }
+        },
+        "training_and_validation_seconds": 1953.2357672809999,
+        "cuda_peak_allocated_bytes": 2415503360,
+        "epoch_hardware": [
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          }
+        ]
+      }
+    ],
+    "bert_lora": [
+      {
+        "context": {
+          "model": "bert_lora",
+          "fold": 1,
+          "kind": "experiments",
+          "plan_digest": "094f04899a37739ef08df5118833ec0f6a4db9a0b8943ce5d8d15d7930d1dc66",
+          "dataset_revision": "559c1937679b0a1d249f87b2a5b26ea665929509",
+          "settings": {
+            "epochs": 5,
+            "learning_rate": 0.0002,
+            "patience": 2,
+            "gradient_accumulation_steps": 1,
+            "mixed_precision": true,
+            "class_weighting": true,
+            "warmup_ratio": 0.1,
+            "seed": 43,
+            "max_grad_norm": 1.0
+          },
+          "model_config": {
+            "pretrained_model": "bert-base-uncased",
+            "pretrained_revision": "86b5e0934494bd15c9632b12f734a8a67f723594",
+            "max_length": 128,
+            "smoke_test": {
+              "train_per_label": 1,
+              "validation_per_label": 1,
+              "batch_size": 2,
+              "max_length": 32,
+              "gradient_accumulation_steps": 2,
+              "epochs": 1
+            },
+            "batch_size": 16,
+            "learning_rate": 0.0002,
+            "epochs": 5,
+            "warmup_ratio": 0.1,
+            "max_grad_norm": 1.0,
+            "class_weighting": true,
+            "rank": 8,
+            "alpha": 16,
+            "dropout": 0.1,
+            "target_modules": [
+              "query",
+              "value"
+            ]
+          },
+          "device": "cuda",
+          "batch_size": 16,
+          "max_length": 128,
+          "keep_best_checkpoint": false,
+          "pretrained_model": "bert-base-uncased",
+          "pretrained_revision": "86b5e0934494bd15c9632b12f734a8a67f723594"
+        },
+        "status": "completed",
+        "epochs_completed": 5,
+        "best_epoch": 5,
+        "internal_validation_macro_f1": 0.7408534538247993,
+        "metrics": {
+          "accuracy": 0.7594806650476369,
+          "macro_precision": 0.7270128573207294,
+          "macro_recall": 0.7762380572865117,
+          "macro_f1": 0.7454470216215371,
+          "weighted_f1": 0.7544146508902094
+        },
+        "per_class": {
+          "caution_and_advice": {
+            "precision": 0.6266233766233766,
+            "recall": 0.7679045092838196,
+            "f1": 0.6901072705601907,
+            "support": 754,
+            "roc_auc": 0.9669526459099167
+          },
+          "displaced_people_and_evacuations": {
+            "precision": 0.8405103668261563,
+            "recall": 0.9410714285714286,
+            "f1": 0.8879528222409435,
+            "support": 560,
+            "roc_auc": 0.9956680676410127
+          },
+          "infrastructure_and_utility_damage": {
+            "precision": 0.7749603803486529,
+            "recall": 0.8556430446194225,
+            "f1": 0.8133056133056134,
+            "support": 1143,
+            "roc_auc": 0.9784777634783521
+          },
+          "injured_or_dead_people": {
+            "precision": 0.9087523277467412,
+            "recall": 0.9549902152641878,
+            "f1": 0.9312977099236641,
+            "support": 1022,
+            "roc_auc": 0.9968704809757416
+          },
+          "missing_or_found_people": {
+            "precision": 0.7592592592592593,
+            "recall": 0.82,
+            "f1": 0.7884615384615384,
+            "support": 50,
+            "roc_auc": 0.993841966966967
+          },
+          "not_humanitarian": {
+            "precision": 0.5829042224510813,
+            "recall": 0.6417233560090703,
+            "f1": 0.6109012412304371,
+            "support": 882,
+            "roc_auc": 0.9449310125787558
+          },
+          "other_relevant_information": {
+            "precision": 0.5884413309982487,
+            "recall": 0.3950617283950617,
+            "f1": 0.47274006331340135,
+            "support": 1701,
+            "roc_auc": 0.8718852058478193
+          },
+          "requests_or_urgent_needs": {
+            "precision": 0.4672566371681416,
+            "recall": 0.7213114754098361,
+            "f1": 0.5671321160042965,
+            "support": 366,
+            "roc_auc": 0.9635492965934194
+          },
+          "rescue_volunteering_or_donation_effort": {
+            "precision": 0.8668752172401808,
+            "recall": 0.8374748153122902,
+            "f1": 0.8519214346712212,
+            "support": 2978,
+            "roc_auc": 0.9704345844682954
+          },
+          "sympathy_and_support": {
+            "precision": 0.8545454545454545,
+            "recall": 0.8272,
+            "f1": 0.8406504065040651,
+            "support": 1250,
+            "roc_auc": 0.9728350253807106
+          }
+        },
+        "label_to_id": {
+          "caution_and_advice": 0,
+          "displaced_people_and_evacuations": 1,
+          "infrastructure_and_utility_damage": 2,
+          "injured_or_dead_people": 3,
+          "missing_or_found_people": 4,
+          "not_humanitarian": 5,
+          "other_relevant_information": 6,
+          "requests_or_urgent_needs": 7,
+          "rescue_volunteering_or_donation_effort": 8,
+          "sympathy_and_support": 9
+        },
+        "training_label_counts": {
+          "injured_or_dead_people": 3475,
+          "infrastructure_and_utility_damage": 3886,
+          "rescue_volunteering_or_donation_effort": 10125,
+          "sympathy_and_support": 4247,
+          "requests_or_urgent_needs": 1247,
+          "other_relevant_information": 5780,
+          "caution_and_advice": 2567,
+          "not_humanitarian": 2996,
+          "displaced_people_and_evacuations": 1904,
+          "missing_or_found_people": 170
+        },
+        "class_counts": {
+          "train": {
+            "injured_or_dead_people": 3475,
+            "infrastructure_and_utility_damage": 3886,
+            "rescue_volunteering_or_donation_effort": 10125,
+            "sympathy_and_support": 4247,
+            "requests_or_urgent_needs": 1247,
+            "other_relevant_information": 5780,
+            "caution_and_advice": 2567,
+            "not_humanitarian": 2996,
+            "displaced_people_and_evacuations": 1904,
+            "missing_or_found_people": 170
+          },
+          "internal_validation": {
+            "injured_or_dead_people": 613,
+            "rescue_volunteering_or_donation_effort": 1787,
+            "sympathy_and_support": 750,
+            "other_relevant_information": 1020,
+            "infrastructure_and_utility_damage": 686,
+            "requests_or_urgent_needs": 220,
+            "caution_and_advice": 453,
+            "not_humanitarian": 529,
+            "displaced_people_and_evacuations": 336,
+            "missing_or_found_people": 30
+          },
+          "heldout": {
+            "rescue_volunteering_or_donation_effort": 2978,
+            "sympathy_and_support": 1250,
+            "infrastructure_and_utility_damage": 1143,
+            "requests_or_urgent_needs": 366,
+            "injured_or_dead_people": 1022,
+            "other_relevant_information": 1701,
+            "caution_and_advice": 754,
+            "not_humanitarian": 882,
+            "displaced_people_and_evacuations": 560,
+            "missing_or_found_people": 50
+          }
+        },
+        "training_and_validation_seconds": 1138.522348466,
+        "cuda_peak_allocated_bytes": 1316446208,
+        "epoch_hardware": [
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          }
+        ]
+      },
+      {
+        "context": {
+          "model": "bert_lora",
+          "fold": 2,
+          "kind": "experiments",
+          "plan_digest": "094f04899a37739ef08df5118833ec0f6a4db9a0b8943ce5d8d15d7930d1dc66",
+          "dataset_revision": "559c1937679b0a1d249f87b2a5b26ea665929509",
+          "settings": {
+            "epochs": 5,
+            "learning_rate": 0.0002,
+            "patience": 2,
+            "gradient_accumulation_steps": 1,
+            "mixed_precision": true,
+            "class_weighting": true,
+            "warmup_ratio": 0.1,
+            "seed": 44,
+            "max_grad_norm": 1.0
+          },
+          "model_config": {
+            "pretrained_model": "bert-base-uncased",
+            "pretrained_revision": "86b5e0934494bd15c9632b12f734a8a67f723594",
+            "max_length": 128,
+            "smoke_test": {
+              "train_per_label": 1,
+              "validation_per_label": 1,
+              "batch_size": 2,
+              "max_length": 32,
+              "gradient_accumulation_steps": 2,
+              "epochs": 1
+            },
+            "batch_size": 16,
+            "learning_rate": 0.0002,
+            "epochs": 5,
+            "warmup_ratio": 0.1,
+            "max_grad_norm": 1.0,
+            "class_weighting": true,
+            "rank": 8,
+            "alpha": 16,
+            "dropout": 0.1,
+            "target_modules": [
+              "query",
+              "value"
+            ]
+          },
+          "device": "cuda",
+          "batch_size": 16,
+          "max_length": 128,
+          "keep_best_checkpoint": false,
+          "pretrained_model": "bert-base-uncased",
+          "pretrained_revision": "86b5e0934494bd15c9632b12f734a8a67f723594"
+        },
+        "status": "completed",
+        "epochs_completed": 5,
+        "best_epoch": 5,
+        "internal_validation_macro_f1": 0.7370730801758272,
+        "metrics": {
+          "accuracy": 0.7546235755651037,
+          "macro_precision": 0.7113670071080703,
+          "macro_recall": 0.7875569146278535,
+          "macro_f1": 0.7380220483396941,
+          "weighted_f1": 0.7467660375347123
+        },
+        "per_class": {
+          "caution_and_advice": {
+            "precision": 0.629746835443038,
+            "recall": 0.7907284768211921,
+            "f1": 0.7011156782149148,
+            "support": 755,
+            "roc_auc": 0.961796910823299
+          },
+          "displaced_people_and_evacuations": {
+            "precision": 0.8222565687789799,
+            "recall": 0.95,
+            "f1": 0.8815244407622204,
+            "support": 560,
+            "roc_auc": 0.991062100475909
+          },
+          "infrastructure_and_utility_damage": {
+            "precision": 0.7678018575851393,
+            "recall": 0.8678915135608049,
+            "f1": 0.8147843942505133,
+            "support": 1143,
+            "roc_auc": 0.9803291868658632
+          },
+          "injured_or_dead_people": {
+            "precision": 0.8984302862419206,
+            "recall": 0.952054794520548,
+            "f1": 0.9244655581947744,
+            "support": 1022,
+            "roc_auc": 0.9941611882654303
+          },
+          "missing_or_found_people": {
+            "precision": 0.6428571428571429,
+            "recall": 0.9,
+            "f1": 0.75,
+            "support": 50,
+            "roc_auc": 0.9961223723723723
+          },
+          "not_humanitarian": {
+            "precision": 0.5749027237354085,
+            "recall": 0.6700680272108843,
+            "f1": 0.618848167539267,
+            "support": 882,
+            "roc_auc": 0.9408452713332891
+          },
+          "other_relevant_information": {
+            "precision": 0.6339937434827946,
+            "recall": 0.35764705882352943,
+            "f1": 0.4573147799924784,
+            "support": 1700,
+            "roc_auc": 0.8675562696764249
+          },
+          "requests_or_urgent_needs": {
+            "precision": 0.4642857142857143,
+            "recall": 0.7459016393442623,
+            "f1": 0.5723270440251572,
+            "support": 366,
+            "roc_auc": 0.9592999228419528
+          },
+          "rescue_volunteering_or_donation_effort": {
+            "precision": 0.8604159323228763,
+            "recall": 0.8196776359973136,
+            "f1": 0.8395528804815133,
+            "support": 2978,
+            "roc_auc": 0.9670089281369101
+          },
+          "sympathy_and_support": {
+            "precision": 0.8189792663476874,
+            "recall": 0.8216,
+            "f1": 0.8202875399361023,
+            "support": 1250,
+            "roc_auc": 0.9724339255499155
+          }
+        },
+        "label_to_id": {
+          "caution_and_advice": 0,
+          "displaced_people_and_evacuations": 1,
+          "infrastructure_and_utility_damage": 2,
+          "injured_or_dead_people": 3,
+          "missing_or_found_people": 4,
+          "not_humanitarian": 5,
+          "other_relevant_information": 6,
+          "requests_or_urgent_needs": 7,
+          "rescue_volunteering_or_donation_effort": 8,
+          "sympathy_and_support": 9
+        },
+        "training_label_counts": {
+          "rescue_volunteering_or_donation_effort": 10125,
+          "sympathy_and_support": 4247,
+          "injured_or_dead_people": 3475,
+          "infrastructure_and_utility_damage": 3886,
+          "requests_or_urgent_needs": 1247,
+          "other_relevant_information": 5781,
+          "caution_and_advice": 2566,
+          "not_humanitarian": 2996,
+          "displaced_people_and_evacuations": 1904,
+          "missing_or_found_people": 170
+        },
+        "class_counts": {
+          "train": {
+            "rescue_volunteering_or_donation_effort": 10125,
+            "sympathy_and_support": 4247,
+            "injured_or_dead_people": 3475,
+            "infrastructure_and_utility_damage": 3886,
+            "requests_or_urgent_needs": 1247,
+            "other_relevant_information": 5781,
+            "caution_and_advice": 2566,
+            "not_humanitarian": 2996,
+            "displaced_people_and_evacuations": 1904,
+            "missing_or_found_people": 170
+          },
+          "internal_validation": {
+            "injured_or_dead_people": 613,
+            "rescue_volunteering_or_donation_effort": 1787,
+            "other_relevant_information": 1020,
+            "infrastructure_and_utility_damage": 686,
+            "sympathy_and_support": 750,
+            "requests_or_urgent_needs": 220,
+            "not_humanitarian": 529,
+            "caution_and_advice": 453,
+            "displaced_people_and_evacuations": 336,
+            "missing_or_found_people": 30
+          },
+          "heldout": {
+            "infrastructure_and_utility_damage": 1143,
+            "rescue_volunteering_or_donation_effort": 2978,
+            "sympathy_and_support": 1250,
+            "requests_or_urgent_needs": 366,
+            "injured_or_dead_people": 1022,
+            "other_relevant_information": 1700,
+            "not_humanitarian": 882,
+            "caution_and_advice": 755,
+            "displaced_people_and_evacuations": 560,
+            "missing_or_found_people": 50
+          }
+        },
+        "training_and_validation_seconds": 1141.9756322340002,
+        "cuda_peak_allocated_bytes": 1316446208,
+        "epoch_hardware": [
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          }
+        ]
+      },
+      {
+        "context": {
+          "model": "bert_lora",
+          "fold": 3,
+          "kind": "experiments",
+          "plan_digest": "094f04899a37739ef08df5118833ec0f6a4db9a0b8943ce5d8d15d7930d1dc66",
+          "dataset_revision": "559c1937679b0a1d249f87b2a5b26ea665929509",
+          "settings": {
+            "epochs": 5,
+            "learning_rate": 0.0002,
+            "patience": 2,
+            "gradient_accumulation_steps": 1,
+            "mixed_precision": true,
+            "class_weighting": true,
+            "warmup_ratio": 0.1,
+            "seed": 45,
+            "max_grad_norm": 1.0
+          },
+          "model_config": {
+            "pretrained_model": "bert-base-uncased",
+            "pretrained_revision": "86b5e0934494bd15c9632b12f734a8a67f723594",
+            "max_length": 128,
+            "smoke_test": {
+              "train_per_label": 1,
+              "validation_per_label": 1,
+              "batch_size": 2,
+              "max_length": 32,
+              "gradient_accumulation_steps": 2,
+              "epochs": 1
+            },
+            "batch_size": 16,
+            "learning_rate": 0.0002,
+            "epochs": 5,
+            "warmup_ratio": 0.1,
+            "max_grad_norm": 1.0,
+            "class_weighting": true,
+            "rank": 8,
+            "alpha": 16,
+            "dropout": 0.1,
+            "target_modules": [
+              "query",
+              "value"
+            ]
+          },
+          "device": "cuda",
+          "batch_size": 16,
+          "max_length": 128,
+          "keep_best_checkpoint": false,
+          "pretrained_model": "bert-base-uncased",
+          "pretrained_revision": "86b5e0934494bd15c9632b12f734a8a67f723594"
+        },
+        "status": "completed",
+        "epochs_completed": 4,
+        "best_epoch": 2,
+        "internal_validation_macro_f1": 0.7330636558182083,
+        "metrics": {
+          "accuracy": 0.7454460532461467,
+          "macro_precision": 0.7148320929488798,
+          "macro_recall": 0.7488644489585135,
+          "macro_f1": 0.7239936282145709,
+          "weighted_f1": 0.7425707494784173
+        },
+        "per_class": {
+          "caution_and_advice": {
+            "precision": 0.60261569416499,
+            "recall": 0.7933774834437086,
+            "f1": 0.6849628359062321,
+            "support": 755,
+            "roc_auc": 0.9645520316815868
+          },
+          "displaced_people_and_evacuations": {
+            "precision": 0.8373983739837398,
+            "recall": 0.9196428571428571,
+            "f1": 0.8765957446808511,
+            "support": 560,
+            "roc_auc": 0.9933096880940646
+          },
+          "infrastructure_and_utility_damage": {
+            "precision": 0.7863036303630363,
+            "recall": 0.8337707786526685,
+            "f1": 0.8093418259023355,
+            "support": 1143,
+            "roc_auc": 0.9773877094060167
+          },
+          "injured_or_dead_people": {
+            "precision": 0.9069548872180451,
+            "recall": 0.9442270058708415,
+            "f1": 0.925215723873442,
+            "support": 1022,
+            "roc_auc": 0.9950903524303594
+          },
+          "missing_or_found_people": {
+            "precision": 0.7674418604651163,
+            "recall": 0.66,
+            "f1": 0.7096774193548387,
+            "support": 50,
+            "roc_auc": 0.9587292351008917
+          },
+          "not_humanitarian": {
+            "precision": 0.5736160188457008,
+            "recall": 0.5527809307604994,
+            "f1": 0.5630057803468208,
+            "support": 881,
+            "roc_auc": 0.9224295385388975
+          },
+          "other_relevant_information": {
+            "precision": 0.5802469135802469,
+            "recall": 0.4147058823529412,
+            "f1": 0.483704974271012,
+            "support": 1700,
+            "roc_auc": 0.867076134173825
+          },
+          "requests_or_urgent_needs": {
+            "precision": 0.4142194744976816,
+            "recall": 0.7302452316076294,
+            "f1": 0.5285996055226825,
+            "support": 367,
+            "roc_auc": 0.9459571655167068
+          },
+          "rescue_volunteering_or_donation_effort": {
+            "precision": 0.8662853056846621,
+            "recall": 0.8136333109469442,
+            "f1": 0.8391341991341992,
+            "support": 2978,
+            "roc_auc": 0.9666051975302602
+          },
+          "sympathy_and_support": {
+            "precision": 0.8132387706855791,
+            "recall": 0.8262610088070457,
+            "f1": 0.8196981731532963,
+            "support": 1249,
+            "roc_auc": 0.9747577249616953
+          }
+        },
+        "label_to_id": {
+          "caution_and_advice": 0,
+          "displaced_people_and_evacuations": 1,
+          "infrastructure_and_utility_damage": 2,
+          "injured_or_dead_people": 3,
+          "missing_or_found_people": 4,
+          "not_humanitarian": 5,
+          "other_relevant_information": 6,
+          "requests_or_urgent_needs": 7,
+          "rescue_volunteering_or_donation_effort": 8,
+          "sympathy_and_support": 9
+        },
+        "training_label_counts": {
+          "injured_or_dead_people": 3475,
+          "sympathy_and_support": 4248,
+          "infrastructure_and_utility_damage": 3886,
+          "rescue_volunteering_or_donation_effort": 10125,
+          "requests_or_urgent_needs": 1246,
+          "other_relevant_information": 5781,
+          "caution_and_advice": 2566,
+          "not_humanitarian": 2997,
+          "displaced_people_and_evacuations": 1904,
+          "missing_or_found_people": 170
+        },
+        "class_counts": {
+          "train": {
+            "injured_or_dead_people": 3475,
+            "sympathy_and_support": 4248,
+            "infrastructure_and_utility_damage": 3886,
+            "rescue_volunteering_or_donation_effort": 10125,
+            "requests_or_urgent_needs": 1246,
+            "other_relevant_information": 5781,
+            "caution_and_advice": 2566,
+            "not_humanitarian": 2997,
+            "displaced_people_and_evacuations": 1904,
+            "missing_or_found_people": 170
+          },
+          "internal_validation": {
+            "rescue_volunteering_or_donation_effort": 1787,
+            "injured_or_dead_people": 613,
+            "sympathy_and_support": 750,
+            "other_relevant_information": 1020,
+            "infrastructure_and_utility_damage": 686,
+            "requests_or_urgent_needs": 220,
+            "not_humanitarian": 529,
+            "caution_and_advice": 453,
+            "displaced_people_and_evacuations": 336,
+            "missing_or_found_people": 30
+          },
+          "heldout": {
+            "rescue_volunteering_or_donation_effort": 2978,
+            "infrastructure_and_utility_damage": 1143,
+            "sympathy_and_support": 1249,
+            "injured_or_dead_people": 1022,
+            "other_relevant_information": 1700,
+            "requests_or_urgent_needs": 367,
+            "caution_and_advice": 755,
+            "not_humanitarian": 881,
+            "displaced_people_and_evacuations": 560,
+            "missing_or_found_people": 50
+          }
+        },
+        "training_and_validation_seconds": 909.5716463979998,
+        "cuda_peak_allocated_bytes": 1316446208,
+        "epoch_hardware": [
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          }
+        ]
+      },
+      {
+        "context": {
+          "model": "bert_lora",
+          "fold": 4,
+          "kind": "experiments",
+          "plan_digest": "094f04899a37739ef08df5118833ec0f6a4db9a0b8943ce5d8d15d7930d1dc66",
+          "dataset_revision": "559c1937679b0a1d249f87b2a5b26ea665929509",
+          "settings": {
+            "epochs": 5,
+            "learning_rate": 0.0002,
+            "patience": 2,
+            "gradient_accumulation_steps": 1,
+            "mixed_precision": true,
+            "class_weighting": true,
+            "warmup_ratio": 0.1,
+            "seed": 46,
+            "max_grad_norm": 1.0
+          },
+          "model_config": {
+            "pretrained_model": "bert-base-uncased",
+            "pretrained_revision": "86b5e0934494bd15c9632b12f734a8a67f723594",
+            "max_length": 128,
+            "smoke_test": {
+              "train_per_label": 1,
+              "validation_per_label": 1,
+              "batch_size": 2,
+              "max_length": 32,
+              "gradient_accumulation_steps": 2,
+              "epochs": 1
+            },
+            "batch_size": 16,
+            "learning_rate": 0.0002,
+            "epochs": 5,
+            "warmup_ratio": 0.1,
+            "max_grad_norm": 1.0,
+            "class_weighting": true,
+            "rank": 8,
+            "alpha": 16,
+            "dropout": 0.1,
+            "target_modules": [
+              "query",
+              "value"
+            ]
+          },
+          "device": "cuda",
+          "batch_size": 16,
+          "max_length": 128,
+          "keep_best_checkpoint": false,
+          "pretrained_model": "bert-base-uncased",
+          "pretrained_revision": "86b5e0934494bd15c9632b12f734a8a67f723594"
+        },
+        "status": "completed",
+        "epochs_completed": 5,
+        "best_epoch": 3,
+        "internal_validation_macro_f1": 0.742923163345006,
+        "metrics": {
+          "accuracy": 0.7520784680056048,
+          "macro_precision": 0.7162197175872108,
+          "macro_recall": 0.7544398224335108,
+          "macro_f1": 0.7317495851233308,
+          "weighted_f1": 0.746554712895273
+        },
+        "per_class": {
+          "caution_and_advice": {
+            "precision": 0.6182019977802442,
+            "recall": 0.7377483443708609,
+            "f1": 0.6727053140096618,
+            "support": 755,
+            "roc_auc": 0.963122766148624
+          },
+          "displaced_people_and_evacuations": {
+            "precision": 0.8262243285939969,
+            "recall": 0.9339285714285714,
+            "f1": 0.8767812238055323,
+            "support": 560,
+            "roc_auc": 0.9911664789129059
+          },
+          "infrastructure_and_utility_damage": {
+            "precision": 0.7445365486058779,
+            "recall": 0.8643919510061242,
+            "f1": 0.8,
+            "support": 1143,
+            "roc_auc": 0.9790970491792478
+          },
+          "injured_or_dead_people": {
+            "precision": 0.8960074280408542,
+            "recall": 0.9442270058708415,
+            "f1": 0.9194854692710814,
+            "support": 1022,
+            "roc_auc": 0.9959988989519631
+          },
+          "missing_or_found_people": {
+            "precision": 0.6896551724137931,
+            "recall": 0.8,
+            "f1": 0.7407407407407407,
+            "support": 50,
+            "roc_auc": 0.992052557484749
+          },
+          "not_humanitarian": {
+            "precision": 0.5914249684741488,
+            "recall": 0.5323496027241771,
+            "f1": 0.5603345280764636,
+            "support": 881,
+            "roc_auc": 0.9375019641952623
+          },
+          "other_relevant_information": {
+            "precision": 0.5569136745607334,
+            "recall": 0.4288235294117647,
+            "f1": 0.48454636091724823,
+            "support": 1700,
+            "roc_auc": 0.8654199954273769
+          },
+          "requests_or_urgent_needs": {
+            "precision": 0.5308370044052864,
+            "recall": 0.6566757493188011,
+            "f1": 0.587088915956151,
+            "support": 367,
+            "roc_auc": 0.9450952887761509
+          },
+          "rescue_volunteering_or_donation_effort": {
+            "precision": 0.8496340652029275,
+            "recall": 0.857622565480188,
+            "f1": 0.8536096256684492,
+            "support": 2978,
+            "roc_auc": 0.9678928422338422
+          },
+          "sympathy_and_support": {
+            "precision": 0.8587619877942458,
+            "recall": 0.7886309047237791,
+            "f1": 0.82220367278798,
+            "support": 1249,
+            "roc_auc": 0.9702520899968706
+          }
+        },
+        "label_to_id": {
+          "caution_and_advice": 0,
+          "displaced_people_and_evacuations": 1,
+          "infrastructure_and_utility_damage": 2,
+          "injured_or_dead_people": 3,
+          "missing_or_found_people": 4,
+          "not_humanitarian": 5,
+          "other_relevant_information": 6,
+          "requests_or_urgent_needs": 7,
+          "rescue_volunteering_or_donation_effort": 8,
+          "sympathy_and_support": 9
+        },
+        "training_label_counts": {
+          "injured_or_dead_people": 3475,
+          "rescue_volunteering_or_donation_effort": 10125,
+          "sympathy_and_support": 4248,
+          "infrastructure_and_utility_damage": 3886,
+          "requests_or_urgent_needs": 1246,
+          "other_relevant_information": 5781,
+          "caution_and_advice": 2566,
+          "not_humanitarian": 2997,
+          "displaced_people_and_evacuations": 1904,
+          "missing_or_found_people": 170
+        },
+        "class_counts": {
+          "train": {
+            "injured_or_dead_people": 3475,
+            "rescue_volunteering_or_donation_effort": 10125,
+            "sympathy_and_support": 4248,
+            "infrastructure_and_utility_damage": 3886,
+            "requests_or_urgent_needs": 1246,
+            "other_relevant_information": 5781,
+            "caution_and_advice": 2566,
+            "not_humanitarian": 2997,
+            "displaced_people_and_evacuations": 1904,
+            "missing_or_found_people": 170
+          },
+          "internal_validation": {
+            "infrastructure_and_utility_damage": 686,
+            "requests_or_urgent_needs": 220,
+            "injured_or_dead_people": 613,
+            "sympathy_and_support": 750,
+            "rescue_volunteering_or_donation_effort": 1787,
+            "other_relevant_information": 1020,
+            "caution_and_advice": 453,
+            "displaced_people_and_evacuations": 336,
+            "not_humanitarian": 529,
+            "missing_or_found_people": 30
+          },
+          "heldout": {
+            "injured_or_dead_people": 1022,
+            "rescue_volunteering_or_donation_effort": 2978,
+            "infrastructure_and_utility_damage": 1143,
+            "sympathy_and_support": 1249,
+            "requests_or_urgent_needs": 367,
+            "other_relevant_information": 1700,
+            "caution_and_advice": 755,
+            "not_humanitarian": 881,
+            "displaced_people_and_evacuations": 560,
+            "missing_or_found_people": 50
+          }
+        },
+        "training_and_validation_seconds": 1137.155553128,
+        "cuda_peak_allocated_bytes": 1316446208,
+        "epoch_hardware": [
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          }
+        ]
+      },
+      {
+        "context": {
+          "model": "bert_lora",
+          "fold": 5,
+          "kind": "experiments",
+          "plan_digest": "094f04899a37739ef08df5118833ec0f6a4db9a0b8943ce5d8d15d7930d1dc66",
+          "dataset_revision": "559c1937679b0a1d249f87b2a5b26ea665929509",
+          "settings": {
+            "epochs": 5,
+            "learning_rate": 0.0002,
+            "patience": 2,
+            "gradient_accumulation_steps": 1,
+            "mixed_precision": true,
+            "class_weighting": true,
+            "warmup_ratio": 0.1,
+            "seed": 47,
+            "max_grad_norm": 1.0
+          },
+          "model_config": {
+            "pretrained_model": "bert-base-uncased",
+            "pretrained_revision": "86b5e0934494bd15c9632b12f734a8a67f723594",
+            "max_length": 128,
+            "smoke_test": {
+              "train_per_label": 1,
+              "validation_per_label": 1,
+              "batch_size": 2,
+              "max_length": 32,
+              "gradient_accumulation_steps": 2,
+              "epochs": 1
+            },
+            "batch_size": 16,
+            "learning_rate": 0.0002,
+            "epochs": 5,
+            "warmup_ratio": 0.1,
+            "max_grad_norm": 1.0,
+            "class_weighting": true,
+            "rank": 8,
+            "alpha": 16,
+            "dropout": 0.1,
+            "target_modules": [
+              "query",
+              "value"
+            ]
+          },
+          "device": "cuda",
+          "batch_size": 16,
+          "max_length": 128,
+          "keep_best_checkpoint": false,
+          "pretrained_model": "bert-base-uncased",
+          "pretrained_revision": "86b5e0934494bd15c9632b12f734a8a67f723594"
+        },
+        "status": "completed",
+        "epochs_completed": 5,
+        "best_epoch": 5,
+        "internal_validation_macro_f1": 0.7242155440194334,
+        "metrics": {
+          "accuracy": 0.7560018682858477,
+          "macro_precision": 0.7094479847522136,
+          "macro_recall": 0.7802995072466704,
+          "macro_f1": 0.7365503997875862,
+          "weighted_f1": 0.7505861744584625
+        },
+        "per_class": {
+          "caution_and_advice": {
+            "precision": 0.6276371308016878,
+            "recall": 0.7880794701986755,
+            "f1": 0.6987668819729889,
+            "support": 755,
+            "roc_auc": 0.9668714433092614
+          },
+          "displaced_people_and_evacuations": {
+            "precision": 0.7907324364723468,
+            "recall": 0.9446428571428571,
+            "f1": 0.8608624898291294,
+            "support": 560,
+            "roc_auc": 0.9934040343589383
+          },
+          "infrastructure_and_utility_damage": {
+            "precision": 0.7846534653465347,
+            "recall": 0.8320209973753281,
+            "f1": 0.8076433121019109,
+            "support": 1143,
+            "roc_auc": 0.9778741969113305
+          },
+          "injured_or_dead_people": {
+            "precision": 0.906567992599445,
+            "recall": 0.958904109589041,
+            "f1": 0.932001902044698,
+            "support": 1022,
+            "roc_auc": 0.9971016648501125
+          },
+          "missing_or_found_people": {
+            "precision": 0.6417910447761194,
+            "recall": 0.86,
+            "f1": 0.7350427350427351,
+            "support": 50,
+            "roc_auc": 0.9832116377287659
+          },
+          "not_humanitarian": {
+            "precision": 0.5730337078651685,
+            "recall": 0.6367763904653803,
+            "f1": 0.603225806451613,
+            "support": 881,
+            "roc_auc": 0.9377256513733654
+          },
+          "other_relevant_information": {
+            "precision": 0.5951526032315978,
+            "recall": 0.39,
+            "f1": 0.47121535181236673,
+            "support": 1700,
+            "roc_auc": 0.8702126269719437
+          },
+          "requests_or_urgent_needs": {
+            "precision": 0.4732142857142857,
+            "recall": 0.7220708446866485,
+            "f1": 0.5717367853290184,
+            "support": 367,
+            "roc_auc": 0.9606464971695124
+          },
+          "rescue_volunteering_or_donation_effort": {
+            "precision": 0.8766583004661169,
+            "recall": 0.8210208193418401,
+            "f1": 0.8479278654413039,
+            "support": 2978,
+            "roc_auc": 0.9715773834485986
+          },
+          "sympathy_and_support": {
+            "precision": 0.8250388802488335,
+            "recall": 0.8494795836669335,
+            "f1": 0.8370808678500986,
+            "support": 1249,
+            "roc_auc": 0.9746655192174043
+          }
+        },
+        "label_to_id": {
+          "caution_and_advice": 0,
+          "displaced_people_and_evacuations": 1,
+          "infrastructure_and_utility_damage": 2,
+          "injured_or_dead_people": 3,
+          "missing_or_found_people": 4,
+          "not_humanitarian": 5,
+          "other_relevant_information": 6,
+          "requests_or_urgent_needs": 7,
+          "rescue_volunteering_or_donation_effort": 8,
+          "sympathy_and_support": 9
+        },
+        "training_label_counts": {
+          "rescue_volunteering_or_donation_effort": 10125,
+          "infrastructure_and_utility_damage": 3886,
+          "injured_or_dead_people": 3475,
+          "sympathy_and_support": 4248,
+          "requests_or_urgent_needs": 1246,
+          "other_relevant_information": 5781,
+          "caution_and_advice": 2566,
+          "not_humanitarian": 2997,
+          "displaced_people_and_evacuations": 1904,
+          "missing_or_found_people": 170
+        },
+        "class_counts": {
+          "train": {
+            "rescue_volunteering_or_donation_effort": 10125,
+            "infrastructure_and_utility_damage": 3886,
+            "injured_or_dead_people": 3475,
+            "sympathy_and_support": 4248,
+            "requests_or_urgent_needs": 1246,
+            "other_relevant_information": 5781,
+            "caution_and_advice": 2566,
+            "not_humanitarian": 2997,
+            "displaced_people_and_evacuations": 1904,
+            "missing_or_found_people": 170
+          },
+          "internal_validation": {
+            "sympathy_and_support": 750,
+            "rescue_volunteering_or_donation_effort": 1787,
+            "infrastructure_and_utility_damage": 686,
+            "requests_or_urgent_needs": 220,
+            "injured_or_dead_people": 613,
+            "not_humanitarian": 529,
+            "caution_and_advice": 453,
+            "other_relevant_information": 1020,
+            "displaced_people_and_evacuations": 336,
+            "missing_or_found_people": 30
+          },
+          "heldout": {
+            "injured_or_dead_people": 1022,
+            "rescue_volunteering_or_donation_effort": 2978,
+            "requests_or_urgent_needs": 367,
+            "infrastructure_and_utility_damage": 1143,
+            "sympathy_and_support": 1249,
+            "other_relevant_information": 1700,
+            "caution_and_advice": 755,
+            "not_humanitarian": 881,
+            "displaced_people_and_evacuations": 560,
+            "missing_or_found_people": 50
+          }
+        },
+        "training_and_validation_seconds": 1183.648736181,
+        "cuda_peak_allocated_bytes": 1316446208,
+        "epoch_hardware": [
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          },
+          {
+            "machine": "x86_64",
+            "device": "cuda",
+            "gpu": "Tesla T4",
+            "torch": "2.14.1+cu130",
+            "cuda": "13.0"
+          }
+        ]
+      }
+    ]
+  }
+}

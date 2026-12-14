@@ -1,0 +1,81 @@
+{
+  "dataset": {
+    "id": "QCRI/HumAID-all",
+    "revision": "559c1937679b0a1d249f87b2a5b26ea665929509",
+    "files": {
+      "train": "data/train-00000-of-00001.parquet",
+      "validation": "data/validation-00000-of-00001.parquet",
+      "test": "data/test-00000-of-00001.parquet"
+    }
+  },
+  "deduplication_priority": [
+    "test",
+    "validation",
+    "train"
+  ],
+  "splits": {
+    "train": {
+      "before": 53531,
+      "missing": 0,
+      "conflicting": 0,
+      "within_split": 0,
+      "cross_split": 4,
+      "after": 53527
+    },
+    "validation": {
+      "before": 7793,
+      "missing": 0,
+      "conflicting": 0,
+      "within_split": 1,
+      "cross_split": 0,
+      "after": 7792
+    },
+    "test": {
+      "before": 15160,
+      "missing": 0,
+      "conflicting": 0,
+      "within_split": 1,
+      "cross_split": 0,
+      "after": 15159
+    }
+  },
+  "num_labels": 10,
+  "label_to_id": {
+    "caution_and_advice": 0,
+    "displaced_people_and_evacuations": 1,
+    "infrastructure_and_utility_damage": 2,
+    "injured_or_dead_people": 3,
+    "missing_or_found_people": 4,
+    "not_humanitarian": 5,
+    "other_relevant_information": 6,
+    "requests_or_urgent_needs": 7,
+    "rescue_volunteering_or_donation_effort": 8,
+    "sympathy_and_support": 9
+  },
+  "training_label_counts": {
+    "injured_or_dead_people": 5110,
+    "rescue_volunteering_or_donation_effort": 14890,
+    "sympathy_and_support": 6247,
+    "infrastructure_and_utility_damage": 5715,
+    "requests_or_urgent_needs": 1833,
+    "other_relevant_information": 8501,
+    "caution_and_advice": 3774,
+    "not_humanitarian": 4407,
+    "displaced_people_and_evacuations": 2800,
+    "missing_or_found_people": 250
+  },
+  "training_class_weights": {
+    "caution_and_advice": 1.4183094501495361,
+    "displaced_people_and_evacuations": 1.9116785526275635,
+    "infrastructure_and_utility_damage": 0.9366054534912109,
+    "injured_or_dead_people": 1.0474951267242432,
+    "missing_or_found_people": 21.41080093383789,
+    "not_humanitarian": 1.2145904302597046,
+    "other_relevant_information": 0.6296553611755371,
+    "requests_or_urgent_needs": 2.9201855659484863,
+    "rescue_volunteering_or_donation_effort": 0.35948288440704346,
+    "sympathy_and_support": 0.8568432927131653
+  },
+  "class_weighting_enabled": false,
+  "vocabulary_size": 22597
+}

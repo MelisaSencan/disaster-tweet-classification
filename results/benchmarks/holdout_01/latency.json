@@ -1,0 +1,42 @@
+{
+  "device": "cuda",
+  "gpu": "Tesla T4",
+  "precision": "float32",
+  "batch_size": 1,
+  "warmup_per_input": 5,
+  "synthetic_inputs": 3,
+  "models": [
+    {
+      "model": "textcnn",
+      "load_ms": 159.3156999999792,
+      "first_ms": 49.47819299991352,
+      "warm_mean_ms": 1.4464141166816564,
+      "warm_median_ms": 1.4111805000993627,
+      "samples": 60
+    },
+    {
+      "model": "bilstm",
+      "load_ms": 173.202505999825,
+      "first_ms": 5.959089000043605,
+      "warm_mean_ms": 1.2567249833371836,
+      "warm_median_ms": 1.2625224999283091,
+      "samples": 60
+    },
+    {
+      "model": "bert_full",
+      "load_ms": 2029.2594180000378,
+      "first_ms": 30.896829999846886,
+      "warm_mean_ms": 11.306750983339953,
+      "warm_median_ms": 11.207122499968136,
+      "samples": 60
+    },
+    {
+      "model": "bert_lora",
+      "load_ms": 294.0503139998327,
+      "first_ms": 13.653518999944936,
+      "warm_mean_ms": 11.936858183332788,
+      "warm_median_ms": 11.569920999932037,
+      "samples": 60
+    }
+  ]
+}

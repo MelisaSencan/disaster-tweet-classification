@@ -1,0 +1,14 @@
+# This wheel passed the MPS smoke test on macOS 14.6.1.
+torch==2.8.0; sys_platform == "darwin" and platform_machine == "arm64"
+torch>=2.6,<3; sys_platform != "darwin" or platform_machine != "arm64"
+numpy==2.2.6
+pandas==2.2.3
+scikit-learn==1.6.1
+matplotlib==3.10.3
+datasets==3.6.0
+huggingface-hub==0.36.2
+transformers==4.51.3
+peft==0.15.2
+accelerate==1.6.0
+PyYAML==6.0.2
+pytest==8.3.5

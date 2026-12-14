@@ -1,0 +1,186 @@
+{
+  "model": "textcnn",
+  "run_kind": "experiments",
+  "architecture": {
+    "embedding_dim": 128,
+    "filters_per_kernel": 128,
+    "kernel_sizes": [
+      3,
+      4,
+      5
+    ],
+    "dropout": 0.3
+  },
+  "max_length": 128,
+  "dataset_revision": "559c1937679b0a1d249f87b2a5b26ea665929509",
+  "train_rows": 53527,
+  "validation_rows": 7792,
+  "settings": {
+    "epochs": 12,
+    "learning_rate": 0.001,
+    "patience": 2,
+    "gradient_accumulation_steps": 1,
+    "mixed_precision": false,
+    "class_weighting": true,
+    "warmup_ratio": 0.0,
+    "seed": 42,
+    "max_grad_norm": null
+  },
+  "device": "cuda",
+  "batch_size": 64,
+  "torch_version": "2.14.1+cu130",
+  "vocabulary_size": 22597,
+  "num_labels": 10,
+  "total_parameters": 3093258,
+  "trainable_parameters": 3093258,
+  "best_epoch": 5,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.3081704002858878,
+      "train_accuracy": 0.5127879387972425,
+      "validation": {
+        "loss": 0.9903113144379132,
+        "accuracy": 0.6565708418891171,
+        "macro_precision": 0.6105114856732344,
+        "macro_recall": 0.6887173556203889,
+        "macro_f1": 0.6162916189103801
+      },
+      "hardware": {
+        "machine": "x86_64",
+        "device": "cuda",
+        "gpu": "Tesla T4",
+        "torch": "2.14.1+cu130",
+        "cuda": "13.0"
+      },
+      "cuda_peak_allocated_bytes": 94644736,
+      "epoch_seconds": 17.543142799000066
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.8755522931173393,
+      "train_accuracy": 0.6503446858594728,
+      "validation": {
+        "loss": 0.8839617306691665,
+        "accuracy": 0.696611909650924,
+        "macro_precision": 0.6641450274151601,
+        "macro_recall": 0.6930509551046014,
+        "macro_f1": 0.6718754656355164
+      },
+      "hardware": {
+        "machine": "x86_64",
+        "device": "cuda",
+        "gpu": "Tesla T4",
+        "torch": "2.14.1+cu130",
+        "cuda": "13.0"
+      },
+      "cuda_peak_allocated_bytes": 94644736,
+      "epoch_seconds": 15.770828326000014
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.73268278367825,
+      "train_accuracy": 0.6988809385917387,
+      "validation": {
+        "loss": 0.8817545367706973,
+        "accuracy": 0.6999486652977412,
+        "macro_precision": 0.6843102388241835,
+        "macro_recall": 0.6954195308585802,
+        "macro_f1": 0.6825423504837895
+      },
+      "hardware": {
+        "machine": "x86_64",
+        "device": "cuda",
+        "gpu": "Tesla T4",
+        "torch": "2.14.1+cu130",
+        "cuda": "13.0"
+      },
+      "cuda_peak_allocated_bytes": 94644736,
+      "epoch_seconds": 16.44500310400008
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.6193404764142659,
+      "train_accuracy": 0.7365441739682776,
+      "validation": {
+        "loss": 0.9441161907184296,
+        "accuracy": 0.686858316221766,
+        "macro_precision": 0.6445659281515963,
+        "macro_recall": 0.7287963050600241,
+        "macro_f1": 0.672667017646851
+      },
+      "hardware": {
+        "machine": "x86_64",
+        "device": "cuda",
+        "gpu": "Tesla T4",
+        "torch": "2.14.1+cu130",
+        "cuda": "13.0"
+      },
+      "cuda_peak_allocated_bytes": 94644736,
+      "epoch_seconds": 16.318901998
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.5232318355254045,
+      "train_accuracy": 0.7713490388028471,
+      "validation": {
+        "loss": 0.8824554509205985,
+        "accuracy": 0.7118839835728953,
+        "macro_precision": 0.6747366480087915,
+        "macro_recall": 0.7043799945530431,
+        "macro_f1": 0.6842291789804493
+      },
+      "hardware": {
+        "machine": "x86_64",
+        "device": "cuda",
+        "gpu": "Tesla T4",
+        "torch": "2.14.1+cu130",
+        "cuda": "13.0"
+      },
+      "cuda_peak_allocated_bytes": 94644736,
+      "epoch_seconds": 16.809350334999976
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.4349578266887885,
+      "train_accuracy": 0.8054066172212154,
+      "validation": {
+        "loss": 0.9739238934350455,
+        "accuracy": 0.6941735112936345,
+        "macro_precision": 0.6689327950111426,
+        "macro_recall": 0.7082260605180775,
+        "macro_f1": 0.6839432884745624
+      },
+      "hardware": {
+        "machine": "x86_64",
+        "device": "cuda",
+        "gpu": "Tesla T4",
+        "torch": "2.14.1+cu130",
+        "cuda": "13.0"
+      },
+      "cuda_peak_allocated_bytes": 94644736,
+      "epoch_seconds": 17.864051577000055
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.3653267480558726,
+      "train_accuracy": 0.836400321333159,
+      "validation": {
+        "loss": 0.9814602787734547,
+        "accuracy": 0.6982802874743327,
+        "macro_precision": 0.6803580768929429,
+        "macro_recall": 0.6879602705313107,
+        "macro_f1": 0.6816503121965095
+      },
+      "hardware": {
+        "machine": "x86_64",
+        "device": "cuda",
+        "gpu": "Tesla T4",
+        "torch": "2.14.1+cu130",
+        "cuda": "13.0"
+      },
+      "cuda_peak_allocated_bytes": 94644736,
+      "epoch_seconds": 16.402883352999993
+    }
+  ]
+}
